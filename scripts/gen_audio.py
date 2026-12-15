@@ -28,7 +28,7 @@ def jobs():
                 yield o["tts"], o["audio_slow"], SLOW
     surv = ROOT / "src" / "content" / "survival.json"
     for c in json.loads(surv.read_text(encoding="utf-8"))["cards"]:
-        yield c["hanzi"].rstrip(":"), f"audio/{c['id']}.mp3", "-10%"
+        yield c["hanzi"].rstrip(":："), f"audio/{c['id']}.mp3", "-10%"
 
 
 MANIFEST = OUT / "audio" / "manifest.json"

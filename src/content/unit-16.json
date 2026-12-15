@@ -49,7 +49,7 @@
   },
   {
    "id": "u16-04",
-   "hanzi": "你是哪国人?",
+   "hanzi": "你是哪国人？",
    "pinyin": "nǐ shì nǎ guó rén?",
    "english": "where are you from?",
    "unit": "u16",
@@ -110,7 +110,7 @@
   },
   {
    "id": "u16-09",
-   "hanzi": "你做什么工作?",
+   "hanzi": "你做什么工作？",
    "pinyin": "nǐ zuò shénme gōngzuò?",
    "english": "what do you do (for work)?",
    "unit": "u16",
@@ -247,7 +247,7 @@
   },
   {
    "id": "u16-20",
-   "hanzi": "好厉害!",
+   "hanzi": "好厉害！",
    "pinyin": "hǎo lìhai!",
    "english": "awesome! / impressive!",
    "unit": "u16",
@@ -288,7 +288,7 @@
   },
   {
    "id": "u16-23",
-   "hanzi": "你去过美国吗?",
+   "hanzi": "你去过美国吗？",
    "pinyin": "nǐ qù guo Měiguó ma?",
    "english": "have you been to the US?",
    "unit": "u16",
@@ -301,7 +301,7 @@
   },
   {
    "id": "u16-24",
-   "hanzi": "欢迎来美国!",
+   "hanzi": "欢迎来美国！",
    "pinyin": "huānyíng lái Měiguó!",
    "english": "welcome to come to the US!",
    "unit": "u16",
@@ -314,7 +314,7 @@
   },
   {
    "id": "u16-25",
-   "hanzi": "你多大?",
+   "hanzi": "你多大？",
    "pinyin": "nǐ duō dà?",
    "english": "how old are you?",
    "unit": "u16",
@@ -328,7 +328,7 @@
   },
   {
    "id": "u16-26",
-   "hanzi": "你结婚了吗?",
+   "hanzi": "你结婚了吗？",
    "pinyin": "nǐ jiéhūn le ma?",
    "english": "are you married?",
    "unit": "u16",
@@ -355,7 +355,7 @@
   },
   {
    "id": "u16-28",
-   "hanzi": "真的吗?",
+   "hanzi": "真的吗？",
    "pinyin": "zhēn de ma?",
    "english": "really?",
    "unit": "u16",
@@ -401,7 +401,7 @@
     {
      "id": "u16-d1-1",
      "speaker": "them",
-     "hanzi": "你好!你是哪国人?",
+     "hanzi": "你好！你是哪国人？",
      "pinyin": "nǐ hǎo! nǐ shì nǎ guó rén?",
      "english": "Hi! Where are you from?",
      "numeric_pinyin": "ni3 hao3 ni3 shi4 na3 guo2 ren2",
@@ -423,7 +423,7 @@
     {
      "id": "u16-d1-3",
      "speaker": "them",
-     "hanzi": "你的中文很好!",
+     "hanzi": "你的中文很好！",
      "pinyin": "nǐ de Zhōngwén hěn hǎo!",
      "english": "Your Chinese is very good!",
      "numeric_pinyin": "ni3 de5 zhong1wen2 hen3 hao3",
@@ -434,7 +434,7 @@
     {
      "id": "u16-d1-4",
      "speaker": "you",
-     "hanzi": "哪里哪里!加微信吧?",
+     "hanzi": "哪里哪里！加微信吧？",
      "pinyin": "nǎli nǎli! jiā Wēixìn ba?",
      "english": "Not at all! Shall we add each other on WeChat?",
      "numeric_pinyin": "na3li5 na3li5 jia1 wei1xin4 ba5",
@@ -445,7 +445,7 @@
     {
      "id": "u16-d1-5",
      "speaker": "them",
-     "hanzi": "好啊!我扫你。",
+     "hanzi": "好啊！我扫你。",
      "pinyin": "hǎo a! wǒ sǎo nǐ.",
      "english": "Sure! I'll scan you.",
      "numeric_pinyin": "hao3 a5 wo3 sao3 ni3",

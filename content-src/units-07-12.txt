@@ -74,7 +74,7 @@ p | 再加一份毛肚 | zài jiā yí fèn máodǔ | one more plate of tripe | 
 @ Hotpot in Chongqing
 A | 要什么锅底? | yào shénme guōdǐ? | Which broth?
 Y | 鸳鸯锅。 | yuānyāng guō. | Half and half.
-A | 红汤要几辣? | hóngtāng yào jǐ là? | How spicy for the red broth?
+A | 红汤要什么辣度? | hóngtāng yào shénme làdù? | How spicy for the red broth?
 Y | 微辣,谢谢。 | wēi là, xièxie. | Mild, thanks.
 A | 好。要点什么菜? | hǎo. yào diǎn shénme cài? | OK. What would you like to order?
 Y | 毛肚、牛肉、土豆,还有豆腐。 | máodǔ, niúròu, tǔdòu, hái yǒu dòufu. | Tripe, beef, potato and tofu.

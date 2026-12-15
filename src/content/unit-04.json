@@ -70,7 +70,7 @@
   },
   {
    "id": "u04-06",
-   "hanzi": "你是我的滴滴吗?",
+   "hanzi": "你是我的滴滴吗？",
    "pinyin": "nǐ shì wǒ de Dīdī ma?",
    "english": "are you my DiDi?",
    "unit": "u04",
@@ -83,7 +83,7 @@
   },
   {
    "id": "u04-07",
-   "hanzi": "车牌号是多少?",
+   "hanzi": "车牌号是多少？",
    "pinyin": "chēpái hào shì duōshao?",
    "english": "what's the license plate?",
    "unit": "u04",
@@ -316,7 +316,7 @@
   },
   {
    "id": "u04-25",
-   "hanzi": "快到了吗?",
+   "hanzi": "快到了吗？",
    "pinyin": "kuài dào le ma?",
    "english": "are we almost there?",
    "unit": "u04",
@@ -355,7 +355,7 @@
   },
   {
    "id": "u04-28",
-   "hanzi": "可以开空调吗?",
+   "hanzi": "可以开空调吗？",
    "pinyin": "kěyǐ kāi kōngtiáo ma?",
    "english": "can you turn on the AC?",
    "unit": "u04",
@@ -368,7 +368,7 @@
   },
   {
    "id": "u04-29",
-   "hanzi": "打表吗?",
+   "hanzi": "打表吗？",
    "pinyin": "dǎ biǎo ma?",
    "english": "do you use the meter?",
    "unit": "u04",
@@ -395,7 +395,7 @@
   },
   {
    "id": "u04-31",
-   "hanzi": "我们五个人,坐得下吗?",
+   "hanzi": "我们五个人，坐得下吗？",
    "pinyin": "wǒmen wǔ gè rén, zuò de xià ma?",
    "english": "there are five of us, do we fit?",
    "unit": "u04",
@@ -415,7 +415,7 @@
     {
      "id": "u04-d1-1",
      "speaker": "them",
-     "hanzi": "尾号多少?",
+     "hanzi": "尾号多少？",
      "pinyin": "wěihào duōshao?",
      "english": "What are your last digits?",
      "numeric_pinyin": "wei3hao4 duo1shao5",
@@ -437,7 +437,7 @@
     {
      "id": "u04-d1-3",
      "speaker": "them",
-     "hanzi": "好,去哪儿?",
+     "hanzi": "好，去哪儿？",
      "pinyin": "hǎo, qù nǎr?",
      "english": "OK, where to?",
      "numeric_pinyin": "hao3 qu4 nar3",
@@ -470,7 +470,7 @@
     {
      "id": "u04-d1-6",
      "speaker": "you",
-     "hanzi": "师傅,在这里停,谢谢!",
+     "hanzi": "师傅，在这里停，谢谢！",
      "pinyin": "shīfu, zài zhèli tíng, xièxie!",
      "english": "Driver, stop here, thanks!",
      "numeric_pinyin": "shi1fu5 zai4 zhe4li5 ting2 xie4xie5",

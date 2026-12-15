@@ -129,7 +129,7 @@
   },
   {
    "id": "u05-11",
-   "hanzi": "在哪儿换乘?",
+   "hanzi": "在哪儿换乘？",
    "pinyin": "zài nǎr huànchéng?",
    "english": "where do I transfer?",
    "unit": "u05",
@@ -236,7 +236,7 @@
   },
   {
    "id": "u05-20",
-   "hanzi": "几号车厢?",
+   "hanzi": "几号车厢？",
    "pinyin": "jǐ hào chēxiāng?",
    "english": "which car number?",
    "unit": "u05",
@@ -297,7 +297,7 @@
   },
   {
    "id": "u05-25",
-   "hanzi": "这趟车去上海吗?",
+   "hanzi": "这趟车去上海吗？",
    "pinyin": "zhè tàng chē qù Shànghǎi ma?",
    "english": "does this train go to Shanghai?",
    "unit": "u05",
@@ -310,7 +310,7 @@
   },
   {
    "id": "u05-26",
-   "hanzi": "下一站是哪儿?",
+   "hanzi": "下一站是哪儿？",
    "pinyin": "xià yí zhàn shì nǎr?",
    "english": "what's the next stop?",
    "unit": "u05",
@@ -361,7 +361,7 @@
   },
   {
    "id": "u05-30",
-   "hanzi": "去……坐几号线?",
+   "hanzi": "去……坐几号线？",
    "pinyin": "qù … zuò jǐ hào xiàn?",
    "english": "which line goes to …?",
    "unit": "u05",
@@ -381,7 +381,7 @@
     {
      "id": "u05-d1-1",
      "speaker": "you",
-     "hanzi": "你好,请问检票口在哪儿?",
+     "hanzi": "你好，请问检票口在哪儿？",
      "pinyin": "nǐ hǎo, qǐngwèn jiǎnpiàokǒu zài nǎr?",
      "english": "Hi, where's the ticket gate?",
      "numeric_pinyin": "ni3 hao3 qing3wen4 jian3piao4kou3 zai4 nar3",
@@ -392,7 +392,7 @@
     {
      "id": "u05-d1-2",
      "speaker": "them",
-     "hanzi": "你的车次是多少?",
+     "hanzi": "你的车次是多少？",
      "pinyin": "nǐ de chēcì shì duōshao?",
      "english": "What's your train number?",
      "numeric_pinyin": "ni3 de5 che1ci4 shi4 duo1shao5",
@@ -425,7 +425,7 @@
     {
      "id": "u05-d1-5",
      "speaker": "you",
-     "hanzi": "谢谢!",
+     "hanzi": "谢谢！",
      "pinyin": "xièxie!",
      "english": "Thanks!",
      "numeric_pinyin": "xie4xie5",

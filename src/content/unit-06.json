@@ -118,7 +118,7 @@
   },
   {
    "id": "u06-10",
-   "hanzi": "要押金吗?",
+   "hanzi": "要押金吗？",
    "pinyin": "yào yājīn ma?",
    "english": "is there a deposit?",
    "unit": "u06",
@@ -143,7 +143,7 @@
   },
   {
    "id": "u06-12",
-   "hanzi": "几点退房?",
+   "hanzi": "几点退房？",
    "pinyin": "jǐ diǎn tuì fáng?",
    "english": "what time is check-out?",
    "unit": "u06",
@@ -168,7 +168,7 @@
   },
   {
    "id": "u06-14",
-   "hanzi": "早餐几点?",
+   "hanzi": "早餐几点？",
    "pinyin": "zǎocān jǐ diǎn?",
    "english": "what time is breakfast?",
    "unit": "u06",
@@ -180,7 +180,7 @@
   },
   {
    "id": "u06-15",
-   "hanzi": "WiFi密码是多少?",
+   "hanzi": "WiFi密码是多少？",
    "pinyin": "WiFi mìmǎ shì duōshao?",
    "english": "what's the WiFi password?",
    "unit": "u06",
@@ -205,7 +205,7 @@
   },
   {
    "id": "u06-17",
-   "hanzi": "可以帮我叫车吗?",
+   "hanzi": "可以帮我叫车吗？",
    "pinyin": "kěyǐ bāng wǒ jiào chē ma?",
    "english": "can you call a car for me?",
    "unit": "u06",
@@ -218,7 +218,7 @@
   },
   {
    "id": "u06-18",
-   "hanzi": "可以寄存行李吗?",
+   "hanzi": "可以寄存行李吗？",
    "pinyin": "kěyǐ jìcún xíngli ma?",
    "english": "can I store my luggage?",
    "unit": "u06",
@@ -319,7 +319,7 @@
   },
   {
    "id": "u06-26",
-   "hanzi": "有转换插头吗?",
+   "hanzi": "有转换插头吗？",
    "pinyin": "yǒu zhuǎnhuàn chātóu ma?",
    "english": "do you have a plug adapter?",
    "unit": "u06",
@@ -379,7 +379,7 @@
     {
      "id": "u06-d1-1",
      "speaker": "them",
-     "hanzi": "您好,办入住吗?",
+     "hanzi": "您好，办入住吗？",
      "pinyin": "nín hǎo, bàn rùzhù ma?",
      "english": "Hello, checking in?",
      "numeric_pinyin": "nin2 hao3 ban4 ru4zhu4 ma5",
@@ -412,7 +412,7 @@
     {
      "id": "u06-d1-4",
      "speaker": "you",
-     "hanzi": "可以用支付宝吗?",
+     "hanzi": "可以用支付宝吗？",
      "pinyin": "kěyǐ yòng Zhīfùbǎo ma?",
      "english": "Can I use Alipay?",
      "numeric_pinyin": "ke3yi3 yong4 zhi1fu4bao3 ma5",
@@ -434,7 +434,7 @@
     {
      "id": "u06-d1-6",
      "speaker": "you",
-     "hanzi": "WiFi密码是多少?",
+     "hanzi": "WiFi密码是多少？",
      "pinyin": "WiFi mìmǎ shì duōshao?",
      "english": "What's the WiFi password?",
      "numeric_pinyin": "WiFi mi4ma3 shi4 duo1shao5",

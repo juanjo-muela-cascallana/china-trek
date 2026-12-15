@@ -185,6 +185,15 @@ def check_against_dict(item, ascii_words):
     return errors, warnings
 
 
+FW = str.maketrans({",": "，", "!": "！", "?": "？", ":": "：", ";": "；"})
+
+
+def fullwidth(hz: str) -> str:
+    """Chinese text uses full-width punctuation; ASCII stays inside Latin words."""
+    hz = re.sub(r'"([^"]*)"', r"“\1”", hz)
+    return hz.translate(FW)
+
+
 def tts_text(hanzi: str) -> str:
     t = hanzi.replace("……", "").replace("…", "")
     if " / " in t:
@@ -267,6 +276,7 @@ def main():
             errors += [f"{where} {obj['id']} {obj['hanzi']}: {e}" for e in e2]
             warnings += [f"{where} {obj['id']} {obj['hanzi']} [{obj['pinyin']}]: {w}" for w in w2]
             obj["tts"] = tts_text(obj["hanzi"])
+            obj["hanzi"] = fullwidth(obj["hanzi"])
             is_item = "type" in obj
             if is_item:
                 total_items += 1

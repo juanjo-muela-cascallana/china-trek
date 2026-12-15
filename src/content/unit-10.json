@@ -69,7 +69,7 @@
   },
   {
    "id": "u10-06",
-   "hanzi": "可以用支付宝吗?",
+   "hanzi": "可以用支付宝吗？",
    "pinyin": "kěyǐ yòng Zhīfùbǎo ma?",
    "english": "can I use Alipay?",
    "unit": "u10",
@@ -82,7 +82,7 @@
   },
   {
    "id": "u10-07",
-   "hanzi": "可以刷卡吗?",
+   "hanzi": "可以刷卡吗？",
    "pinyin": "kěyǐ shuā kǎ ma?",
    "english": "can I pay by card?",
    "unit": "u10",
@@ -171,7 +171,7 @@
   },
   {
    "id": "u10-14",
-   "hanzi": "你收到了吗?",
+   "hanzi": "你收到了吗？",
    "pinyin": "nǐ shōu dào le ma?",
    "english": "did you receive it?",
    "unit": "u10",
@@ -259,7 +259,7 @@
   },
   {
    "id": "u10-21",
-   "hanzi": "可以找零吗?",
+   "hanzi": "可以找零吗？",
    "pinyin": "kěyǐ zhǎo líng ma?",
    "english": "can you give change?",
    "unit": "u10",
@@ -272,7 +272,7 @@
   },
   {
    "id": "u10-22",
-   "hanzi": "能开发票吗?",
+   "hanzi": "能开发票吗？",
    "pinyin": "néng kāi fāpiào ma?",
    "english": "can you issue a receipt?",
    "unit": "u10",
@@ -391,7 +391,7 @@
     {
      "id": "u10-d1-3",
      "speaker": "them",
-     "hanzi": "好,二维码在这儿。",
+     "hanzi": "好，二维码在这儿。",
      "pinyin": "hǎo, èrwéimǎ zài zhèr.",
      "english": "OK, the QR code is here.",
      "numeric_pinyin": "hao3 er4wei2ma3 zai4 zher4",
@@ -402,7 +402,7 @@
     {
      "id": "u10-d1-4",
      "speaker": "you",
-     "hanzi": "付好了。你收到了吗?",
+     "hanzi": "付好了。你收到了吗？",
      "pinyin": "fù hǎo le. nǐ shōu dào le ma?",
      "english": "Paid. Did you get it?",
      "numeric_pinyin": "fu4 hao3 le5 ni3 shou1 dao4 le5 ma5",
@@ -413,7 +413,7 @@
     {
      "id": "u10-d1-5",
      "speaker": "them",
-     "hanzi": "收到了,谢谢!",
+     "hanzi": "收到了，谢谢！",
      "pinyin": "shōu dào le, xièxie!",
      "english": "Got it, thanks!",
      "numeric_pinyin": "shou1 dao4 le5 xie4xie5",

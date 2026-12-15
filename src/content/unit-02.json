@@ -265,7 +265,7 @@
   },
   {
    "id": "u02-23",
-   "hanzi": "多少钱?",
+   "hanzi": "多少钱？",
    "pinyin": "duōshao qián?",
    "english": "how much is it?",
    "unit": "u02",
@@ -279,7 +279,7 @@
   },
   {
    "id": "u02-24",
-   "hanzi": "一共多少钱?",
+   "hanzi": "一共多少钱？",
    "pinyin": "yígòng duōshao qián?",
    "english": "how much in total?",
    "unit": "u02",
@@ -384,7 +384,7 @@
     {
      "id": "u02-d1-1",
      "speaker": "you",
-     "hanzi": "这个多少钱?",
+     "hanzi": "这个多少钱？",
      "pinyin": "zhège duōshao qián?",
      "english": "How much is this?",
      "numeric_pinyin": "zhe4ge5 duo1shao5 qian2",
@@ -406,7 +406,7 @@
     {
      "id": "u02-d1-3",
      "speaker": "you",
-     "hanzi": "两个多少钱?",
+     "hanzi": "两个多少钱？",
      "pinyin": "liǎng gè duōshao qián?",
      "english": "How much for two?",
      "numeric_pinyin": "liang3 ge4 duo1shao5 qian2",
@@ -428,7 +428,7 @@
     {
      "id": "u02-d1-5",
      "speaker": "you",
-     "hanzi": "好的,谢谢。",
+     "hanzi": "好的，谢谢。",
      "pinyin": "hǎo de, xièxie.",
      "english": "OK, thanks.",
      "numeric_pinyin": "hao3 de5 xie4xie5",

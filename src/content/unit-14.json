@@ -58,7 +58,7 @@
   },
   {
    "id": "u14-05",
-   "hanzi": "要预约吗?",
+   "hanzi": "要预约吗？",
    "pinyin": "yào yùyuē ma?",
    "english": "do I need to book?",
    "unit": "u14",
@@ -250,7 +250,7 @@
   },
   {
    "id": "u14-21",
-   "hanzi": "博物馆几点关门?",
+   "hanzi": "博物馆几点关门？",
    "pinyin": "bówùguǎn jǐ diǎn guān mén?",
    "english": "what time does the museum close?",
    "unit": "u14",
@@ -263,7 +263,7 @@
   },
   {
    "id": "u14-22",
-   "hanzi": "可以进去吗?",
+   "hanzi": "可以进去吗？",
    "pinyin": "kěyǐ jìnqu ma?",
    "english": "can we go in?",
    "unit": "u14",
@@ -276,7 +276,7 @@
   },
   {
    "id": "u14-23",
-   "hanzi": "门票多少钱?",
+   "hanzi": "门票多少钱？",
    "pinyin": "ménpiào duōshao qián?",
    "english": "how much is the ticket?",
    "unit": "u14",
@@ -288,7 +288,7 @@
   },
   {
    "id": "u14-24",
-   "hanzi": "这是什么?",
+   "hanzi": "这是什么？",
    "pinyin": "zhè shì shénme?",
    "english": "what is this?",
    "unit": "u14",
@@ -301,7 +301,7 @@
   },
   {
    "id": "u14-25",
-   "hanzi": "太美了!",
+   "hanzi": "太美了！",
    "pinyin": "tài měi le!",
    "english": "so beautiful!",
    "unit": "u14",
@@ -314,7 +314,7 @@
   },
   {
    "id": "u14-26",
-   "hanzi": "太酷了!",
+   "hanzi": "太酷了！",
    "pinyin": "tài kù le!",
    "english": "so cool!",
    "unit": "u14",
@@ -354,7 +354,7 @@
   },
   {
    "id": "u14-29",
-   "hanzi": "在哪儿排队?",
+   "hanzi": "在哪儿排队？",
    "pinyin": "zài nǎr páiduì?",
    "english": "where's the line?",
    "unit": "u14",
@@ -387,7 +387,7 @@
     {
      "id": "u14-d1-1",
      "speaker": "you",
-     "hanzi": "你好,买三张门票。",
+     "hanzi": "你好，买三张门票。",
      "pinyin": "nǐ hǎo, mǎi sān zhāng ménpiào.",
      "english": "Hi, three tickets please.",
      "numeric_pinyin": "ni3 hao3 mai3 san1 zhang1 men2piao4",
@@ -409,7 +409,7 @@
     {
      "id": "u14-d1-3",
      "speaker": "you",
-     "hanzi": "好的。熊猫在哪儿?",
+     "hanzi": "好的。熊猫在哪儿？",
      "pinyin": "hǎo de. xióngmāo zài nǎr?",
      "english": "OK. Where are the pandas?",
      "numeric_pinyin": "hao3 de5 xiong2mao1 zai4 nar3",
@@ -420,7 +420,7 @@
     {
      "id": "u14-d1-4",
      "speaker": "them",
-     "hanzi": "一直走,左边。",
+     "hanzi": "一直走，左边。",
      "pinyin": "yìzhí zǒu, zuǒbian.",
      "english": "Straight ahead, on the left.",
      "numeric_pinyin": "yi4zhi2 zou3 zuo3bian5",
@@ -431,7 +431,7 @@
     {
      "id": "u14-d1-5",
      "speaker": "you",
-     "hanzi": "太好了,谢谢!",
+     "hanzi": "太好了，谢谢！",
      "pinyin": "tài hǎo le, xièxie!",
      "english": "Great, thanks!",
      "numeric_pinyin": "tai4 hao3 le5 xie4xie5",

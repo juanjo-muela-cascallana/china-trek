@@ -96,7 +96,7 @@
   },
   {
    "id": "u03-08",
-   "hanzi": "可以吗?",
+   "hanzi": "可以吗？",
    "pinyin": "kěyǐ ma?",
    "english": "is that OK?",
    "unit": "u03",
@@ -146,7 +146,7 @@
   },
   {
    "id": "u03-12",
-   "hanzi": "有……吗?",
+   "hanzi": "有……吗？",
    "pinyin": "yǒu … ma?",
    "english": "do you have …?",
    "unit": "u03",
@@ -347,7 +347,7 @@
   },
   {
    "id": "u03-27",
-   "hanzi": "你会说英文吗?",
+   "hanzi": "你会说英文吗？",
    "pinyin": "nǐ huì shuō Yīngwén ma?",
    "english": "do you speak English?",
    "unit": "u03",
@@ -360,7 +360,7 @@
   },
   {
    "id": "u03-28",
-   "hanzi": "什么?",
+   "hanzi": "什么？",
    "pinyin": "shénme?",
    "english": "what?",
    "unit": "u03",
@@ -398,7 +398,7 @@
   },
   {
    "id": "u03-31",
-   "hanzi": "太好了!",
+   "hanzi": "太好了！",
    "pinyin": "tài hǎo le!",
    "english": "great!",
    "unit": "u03",
@@ -418,7 +418,7 @@
     {
      "id": "u03-d1-1",
      "speaker": "them",
-     "hanzi": "你要什么?",
+     "hanzi": "你要什么？",
      "pinyin": "nǐ yào shénme?",
      "english": "What do you want?",
      "numeric_pinyin": "ni3 yao4 shen2me5",
@@ -429,7 +429,7 @@
     {
      "id": "u03-d1-2",
      "speaker": "you",
-     "hanzi": "我要这个。有大的吗?",
+     "hanzi": "我要这个。有大的吗？",
      "pinyin": "wǒ yào zhège. yǒu dà de ma?",
      "english": "I want this. Do you have a big one?",
      "numeric_pinyin": "wo3 yao4 zhe4ge5 you3 da4 de5 ma5",
@@ -451,7 +451,7 @@
     {
      "id": "u03-d1-4",
      "speaker": "you",
-     "hanzi": "好的,可以。",
+     "hanzi": "好的，可以。",
      "pinyin": "hǎo de, kěyǐ.",
      "english": "OK, that's fine.",
      "numeric_pinyin": "hao3 de5 ke3yi3",

@@ -22,7 +22,7 @@
   },
   {
    "id": "u13-02",
-   "hanzi": "……在哪儿?",
+   "hanzi": "……在哪儿？",
    "pinyin": "… zài nǎr?",
    "english": "where is …?",
    "unit": "u13",
@@ -35,7 +35,7 @@
   },
   {
    "id": "u13-03",
-   "hanzi": "厕所在哪儿?",
+   "hanzi": "厕所在哪儿？",
    "pinyin": "cèsuǒ zài nǎr?",
    "english": "where's the toilet?",
    "unit": "u13",
@@ -73,7 +73,7 @@
   },
   {
    "id": "u13-06",
-   "hanzi": "地铁站在哪儿?",
+   "hanzi": "地铁站在哪儿？",
    "pinyin": "dìtiě zhàn zài nǎr?",
    "english": "where's the metro station?",
    "unit": "u13",
@@ -85,7 +85,7 @@
   },
   {
    "id": "u13-07",
-   "hanzi": "离这儿远吗?",
+   "hanzi": "离这儿远吗？",
    "pinyin": "lí zhèr yuǎn ma?",
    "english": "is it far from here?",
    "unit": "u13",
@@ -132,7 +132,7 @@
   },
   {
    "id": "u13-11",
-   "hanzi": "走路要多久?",
+   "hanzi": "走路要多久？",
    "pinyin": "zǒulù yào duō jiǔ?",
    "english": "how long is the walk?",
    "unit": "u13",
@@ -334,7 +334,7 @@
   },
   {
    "id": "u13-28",
-   "hanzi": "可以给我看地图吗?",
+   "hanzi": "可以给我看地图吗？",
    "pinyin": "kěyǐ gěi wǒ kàn dìtú ma?",
    "english": "can you show me on the map?",
    "unit": "u13",
@@ -380,7 +380,7 @@
     {
      "id": "u13-d1-1",
      "speaker": "you",
-     "hanzi": "请问,洪崖洞在哪儿?",
+     "hanzi": "请问，洪崖洞在哪儿？",
      "pinyin": "qǐngwèn, Hóngyádòng zài nǎr?",
      "english": "Excuse me, where's Hongyadong?",
      "numeric_pinyin": "qing3wen4 hong2ya2dong4 zai4 nar3",
@@ -391,7 +391,7 @@
     {
      "id": "u13-d1-2",
      "speaker": "them",
-     "hanzi": "一直走,然后往左拐。",
+     "hanzi": "一直走，然后往左拐。",
      "pinyin": "yìzhí zǒu, ránhòu wǎng zuǒ guǎi.",
      "english": "Go straight, then turn left.",
      "numeric_pinyin": "yi4zhi2 zou3 ran2hou4 wang3 zuo3 guai3",
@@ -402,7 +402,7 @@
     {
      "id": "u13-d1-3",
      "speaker": "you",
-     "hanzi": "离这儿远吗?",
+     "hanzi": "离这儿远吗？",
      "pinyin": "lí zhèr yuǎn ma?",
      "english": "Is it far from here?",
      "numeric_pinyin": "li2 zher4 yuan3 ma5",
@@ -413,7 +413,7 @@
     {
      "id": "u13-d1-4",
      "speaker": "them",
-     "hanzi": "不远,走路十分钟。",
+     "hanzi": "不远，走路十分钟。",
      "pinyin": "bù yuǎn, zǒulù shí fēnzhōng.",
      "english": "Not far, ten minutes on foot.",
      "numeric_pinyin": "bu4 yuan3 zou3lu4 shi2 fen1zhong1",
@@ -424,7 +424,7 @@
     {
      "id": "u13-d1-5",
      "speaker": "you",
-     "hanzi": "谢谢!",
+     "hanzi": "谢谢！",
      "pinyin": "xièxie!",
      "english": "Thanks!",
      "numeric_pinyin": "xie4xie5",

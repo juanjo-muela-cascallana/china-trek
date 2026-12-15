@@ -76,3 +76,19 @@ describe('lesson builder', () => {
     expect(nextUnit(UNITS, cards).id).toBe('u02')
   })
 })
+
+describe('synonym groups', () => {
+  it('every hanzi in SYNONYM_GROUPS exists in the course', async () => {
+    const { SYNONYM_GROUPS } = await import('../../src/lib/lesson')
+    const hz = new Set(ALL_ITEMS.map((i) => i.hanzi))
+    for (const g of SYNONYM_GROUPS) for (const h of g) expect(hz.has(h), h).toBe(true)
+  })
+  it('never offers a synonym as a wrong option', async () => {
+    const { areSynonyms } = await import('../../src/lib/lesson')
+    for (let seed = 1; seed < 200; seed++) {
+      const l = buildLesson(UNITS[seed % UNITS.length], {}, opts(seed))
+      for (const e of l.exercises)
+        if (e.kind === 'en2zh' || e.kind === 'listen') for (const o of e.options) if (o.id !== e.item.id) expect(areSynonyms(e.item, o), `${e.item.hanzi} vs ${o.hanzi}`).toBe(false)
+    }
+  })
+})

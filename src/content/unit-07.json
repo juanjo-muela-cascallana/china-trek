@@ -33,7 +33,7 @@
   },
   {
    "id": "u07-03",
-   "hanzi": "几位?",
+   "hanzi": "几位？",
    "pinyin": "jǐ wèi?",
    "english": "how many people?",
    "unit": "u07",
@@ -60,7 +60,7 @@
   },
   {
    "id": "u07-05",
-   "hanzi": "有位子吗?",
+   "hanzi": "有位子吗？",
    "pinyin": "yǒu wèizi ma?",
    "english": "do you have a table?",
    "unit": "u07",
@@ -85,7 +85,7 @@
   },
   {
    "id": "u07-07",
-   "hanzi": "有英文菜单吗?",
+   "hanzi": "有英文菜单吗？",
    "pinyin": "yǒu Yīngwén càidān ma?",
    "english": "do you have an English menu?",
    "unit": "u07",
@@ -138,7 +138,7 @@
   },
   {
    "id": "u07-11",
-   "hanzi": "这个,这个,还有这个",
+   "hanzi": "这个，这个，还有这个",
    "pinyin": "zhège, zhège, hái yǒu zhège",
    "english": "this, this, and this",
    "unit": "u07",
@@ -152,7 +152,7 @@
   },
   {
    "id": "u07-12",
-   "hanzi": "有什么推荐?",
+   "hanzi": "有什么推荐？",
    "pinyin": "yǒu shénme tuījiàn?",
    "english": "what do you recommend?",
    "unit": "u07",
@@ -165,7 +165,7 @@
   },
   {
    "id": "u07-13",
-   "hanzi": "招牌菜是什么?",
+   "hanzi": "招牌菜是什么？",
    "pinyin": "zhāopáicài shì shénme?",
    "english": "what's the signature dish?",
    "unit": "u07",
@@ -352,7 +352,7 @@
   },
   {
    "id": "u07-28",
-   "hanzi": "好吃!",
+   "hanzi": "好吃！",
    "pinyin": "hǎochī!",
    "english": "delicious!",
    "unit": "u07",
@@ -392,7 +392,7 @@
   },
   {
    "id": "u07-31",
-   "hanzi": "可以打包吗?",
+   "hanzi": "可以打包吗？",
    "pinyin": "kěyǐ dǎbāo ma?",
    "english": "can I get it to go?",
    "unit": "u07",
@@ -426,7 +426,7 @@
     {
      "id": "u07-d1-1",
      "speaker": "them",
-     "hanzi": "几位?",
+     "hanzi": "几位？",
      "pinyin": "jǐ wèi?",
      "english": "How many people?",
      "numeric_pinyin": "ji3 wei4",
@@ -437,7 +437,7 @@
     {
      "id": "u07-d1-2",
      "speaker": "you",
-     "hanzi": "四位。有英文菜单吗?",
+     "hanzi": "四位。有英文菜单吗？",
      "pinyin": "sì wèi. yǒu Yīngwén càidān ma?",
      "english": "Four. Do you have an English menu?",
      "numeric_pinyin": "si4 wei4 you3 ying1wen2 cai4dan1 ma5",
@@ -448,7 +448,7 @@
     {
      "id": "u07-d1-3",
      "speaker": "them",
-     "hanzi": "没有,扫码点餐。",
+     "hanzi": "没有，扫码点餐。",
      "pinyin": "méiyǒu, sǎo mǎ diǎn cān.",
      "english": "No, scan the code to order.",
      "numeric_pinyin": "mei2you3 sao3 ma3 dian3 can1",
@@ -459,7 +459,7 @@
     {
      "id": "u07-d1-4",
      "speaker": "you",
-     "hanzi": "好的。有什么推荐?",
+     "hanzi": "好的。有什么推荐？",
      "pinyin": "hǎo de. yǒu shénme tuījiàn?",
      "english": "OK. What do you recommend?",
      "numeric_pinyin": "hao3 de5 you3 shen2me5 tui1jian4",
@@ -481,7 +481,7 @@
     {
      "id": "u07-d1-6",
      "speaker": "you",
-     "hanzi": "好,来两笼。",
+     "hanzi": "好，来两笼。",
      "pinyin": "hǎo, lái liǎng lóng.",
      "english": "OK, two baskets.",
      "numeric_pinyin": "hao3 lai2 liang3 long2",

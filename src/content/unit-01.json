@@ -237,7 +237,7 @@
   },
   {
    "id": "u01-18",
-   "hanzi": "你叫什么名字?",
+   "hanzi": "你叫什么名字？",
    "pinyin": "nǐ jiào shénme míngzi?",
    "english": "what's your name?",
    "unit": "u01",
@@ -406,7 +406,7 @@
   },
   {
    "id": "u01-32",
-   "hanzi": "您贵姓?",
+   "hanzi": "您贵姓？",
    "pinyin": "nín guì xìng?",
    "english": "may I ask your surname? (polite)",
    "unit": "u01",
@@ -426,7 +426,7 @@
     {
      "id": "u01-d1-1",
      "speaker": "them",
-     "hanzi": "你好!欢迎!",
+     "hanzi": "你好！欢迎！",
      "pinyin": "nǐ hǎo! huānyíng!",
      "english": "Hello! Welcome!",
      "numeric_pinyin": "ni3 hao3 huan1ying2",
@@ -437,7 +437,7 @@
     {
      "id": "u01-d1-2",
      "speaker": "you",
-     "hanzi": "您好!很高兴认识您。",
+     "hanzi": "您好！很高兴认识您。",
      "pinyin": "nín hǎo! hěn gāoxìng rènshi nín.",
      "english": "Hello! Nice to meet you.",
      "numeric_pinyin": "nin2 hao3 hen3 gao1xing4 ren4shi5 nin2",
@@ -448,7 +448,7 @@
     {
      "id": "u01-d1-3",
      "speaker": "them",
-     "hanzi": "你叫什么名字?",
+     "hanzi": "你叫什么名字？",
      "pinyin": "nǐ jiào shénme míngzi?",
      "english": "What's your name?",
      "numeric_pinyin": "ni3 jiao4 shen2me5 ming2zi5",
@@ -470,7 +470,7 @@
     {
      "id": "u01-d1-5",
      "speaker": "them",
-     "hanzi": "太好了!",
+     "hanzi": "太好了！",
      "pinyin": "tài hǎo le!",
      "english": "Great!",
      "numeric_pinyin": "tai4 hao3 le5",
@@ -481,7 +481,7 @@
     {
      "id": "u01-d1-6",
      "speaker": "you",
-     "hanzi": "谢谢!",
+     "hanzi": "谢谢！",
      "pinyin": "xièxie!",
      "english": "Thank you!",
      "numeric_pinyin": "xie4xie5",

@@ -8,7 +8,7 @@
  "items": [
   {
    "id": "u20-01",
-   "hanzi": "救命!",
+   "hanzi": "救命！",
    "pinyin": "jiùmìng!",
    "english": "help! (emergency)",
    "unit": "u20",
@@ -244,7 +244,7 @@
   },
   {
    "id": "u20-20",
-   "hanzi": "有止痛药吗?",
+   "hanzi": "有止痛药吗？",
    "pinyin": "yǒu zhǐtòngyào ma?",
    "english": "do you have painkillers?",
    "unit": "u20",
@@ -321,7 +321,7 @@
   },
   {
    "id": "u20-26",
-   "hanzi": "叫救护车!",
+   "hanzi": "叫救护车！",
    "pinyin": "jiào jiùhùchē!",
    "english": "call an ambulance!",
    "unit": "u20",
@@ -334,7 +334,7 @@
   },
   {
    "id": "u20-27",
-   "hanzi": "着火了!",
+   "hanzi": "着火了！",
    "pinyin": "zháohuǒ le!",
    "english": "fire!",
    "unit": "u20",
@@ -347,7 +347,7 @@
   },
   {
    "id": "u20-28",
-   "hanzi": "小偷!",
+   "hanzi": "小偷！",
    "pinyin": "xiǎotōu!",
    "english": "thief!",
    "unit": "u20",
@@ -373,7 +373,7 @@
   },
   {
    "id": "u20-30",
-   "hanzi": "一天吃几次?",
+   "hanzi": "一天吃几次？",
    "pinyin": "yì tiān chī jǐ cì?",
    "english": "how many times a day (do I take it)?",
    "unit": "u20",
@@ -393,7 +393,7 @@
     {
      "id": "u20-d1-1",
      "speaker": "you",
-     "hanzi": "你好,我不舒服。",
+     "hanzi": "你好，我不舒服。",
      "pinyin": "nǐ hǎo, wǒ bù shūfu.",
      "english": "Hi, I don't feel well.",
      "numeric_pinyin": "ni3 hao3 wo3 bu4 shu1fu5",
@@ -404,7 +404,7 @@
     {
      "id": "u20-d1-2",
      "speaker": "them",
-     "hanzi": "哪里不舒服?",
+     "hanzi": "哪里不舒服？",
      "pinyin": "nǎli bù shūfu?",
      "english": "What's wrong?",
      "numeric_pinyin": "na3li5 bu4 shu1fu5",
@@ -415,7 +415,7 @@
     {
      "id": "u20-d1-3",
      "speaker": "you",
-     "hanzi": "我肚子疼,拉肚子。",
+     "hanzi": "我肚子疼，拉肚子。",
      "pinyin": "wǒ dùzi téng, lā dùzi.",
      "english": "I have a stomachache and diarrhea.",
      "numeric_pinyin": "wo3 du4zi5 teng2 la1 du4zi5",
@@ -437,7 +437,7 @@
     {
      "id": "u20-d1-5",
      "speaker": "you",
-     "hanzi": "一天吃几次?",
+     "hanzi": "一天吃几次？",
      "pinyin": "yì tiān chī jǐ cì?",
      "english": "How many times a day?",
      "numeric_pinyin": "yi4 tian1 chi1 ji3 ci4",

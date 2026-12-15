@@ -58,7 +58,7 @@
   },
   {
    "id": "u22-05",
-   "hanzi": "中国菜太好吃了!",
+   "hanzi": "中国菜太好吃了！",
    "pinyin": "Zhōngguó cài tài hǎochī le!",
    "english": "Chinese food is so delicious!",
    "unit": "u22",
@@ -70,7 +70,7 @@
   },
   {
    "id": "u22-06",
-   "hanzi": "下次再来!",
+   "hanzi": "下次再来！",
    "pinyin": "xià cì zài lái!",
    "english": "I'll come again next time!",
    "unit": "u22",
@@ -149,7 +149,7 @@
   },
   {
    "id": "u22-12",
-   "hanzi": "去机场要多长时间?",
+   "hanzi": "去机场要多长时间？",
    "pinyin": "qù jīchǎng yào duō cháng shíjiān?",
    "english": "how long to the airport?",
    "unit": "u22",
@@ -162,7 +162,7 @@
   },
   {
    "id": "u22-13",
-   "hanzi": "我们的航班几点?",
+   "hanzi": "我们的航班几点？",
    "pinyin": "wǒmen de hángbān jǐ diǎn?",
    "english": "what time is our flight?",
    "unit": "u22",
@@ -235,7 +235,7 @@
   },
   {
    "id": "u22-19",
-   "hanzi": "中国,再见!",
+   "hanzi": "中国，再见！",
    "pinyin": "Zhōngguó, zàijiàn!",
    "english": "goodbye, China!",
    "unit": "u22",
@@ -309,7 +309,7 @@
   },
   {
    "id": "u22-25",
-   "hanzi": "加油!",
+   "hanzi": "加油！",
    "pinyin": "jiāyóu!",
    "english": "you can do it! / go go go!",
    "unit": "u22",
@@ -330,7 +330,7 @@
     {
      "id": "u22-d1-1",
      "speaker": "you",
-     "hanzi": "师傅,去机场。",
+     "hanzi": "师傅，去机场。",
      "pinyin": "shīfu, qù jīchǎng.",
      "english": "Driver, to the airport.",
      "numeric_pinyin": "shi1fu5 qu4 ji1chang3",
@@ -341,7 +341,7 @@
     {
      "id": "u22-d1-2",
      "speaker": "them",
-     "hanzi": "哪个航站楼?",
+     "hanzi": "哪个航站楼？",
      "pinyin": "nǎge hángzhànlóu?",
      "english": "Which terminal?",
      "numeric_pinyin": "na3ge5 hang2zhan4lou2",
@@ -352,7 +352,7 @@
     {
      "id": "u22-d1-3",
      "speaker": "you",
-     "hanzi": "二号航站楼。要多长时间?",
+     "hanzi": "二号航站楼。要多长时间？",
      "pinyin": "èr hào hángzhànlóu. yào duō cháng shíjiān?",
      "english": "Terminal 2. How long does it take?",
      "numeric_pinyin": "er4 hao4 hang2zhan4lou2 yao4 duo1 chang2 shi2jian1",
@@ -374,7 +374,7 @@
     {
      "id": "u22-d1-5",
      "speaker": "you",
-     "hanzi": "好的。辛苦了!",
+     "hanzi": "好的。辛苦了！",
      "pinyin": "hǎo de. xīnkǔ le!",
      "english": "OK. Thanks for your hard work!",
      "numeric_pinyin": "hao3 de5 xin1ku3 le5",
@@ -391,7 +391,7 @@
     {
      "id": "u22-d2-1",
      "speaker": "them",
-     "hanzi": "几位?",
+     "hanzi": "几位？",
      "pinyin": "jǐ wèi?",
      "english": "How many people?",
      "numeric_pinyin": "ji3 wei4",
@@ -402,7 +402,7 @@
     {
      "id": "u22-d2-2",
      "speaker": "you",
-     "hanzi": "我们十个人。有大桌吗?",
+     "hanzi": "我们十个人。有大桌吗？",
      "pinyin": "wǒmen shí gè rén. yǒu dà zhuō ma?",
      "english": "We're ten. Do you have a big table?",
      "numeric_pinyin": "wo3men5 shi2 ge4 ren2 you3 da4 zhuo1 ma5",
@@ -413,7 +413,7 @@
     {
      "id": "u22-d2-3",
      "speaker": "them",
-     "hanzi": "有,这边请。",
+     "hanzi": "有，这边请。",
      "pinyin": "yǒu, zhè biān qǐng.",
      "english": "Yes, this way please.",
      "numeric_pinyin": "you3 zhe4 bian1 qing3",
@@ -424,7 +424,7 @@
     {
      "id": "u22-d2-4",
      "speaker": "you",
-     "hanzi": "我们要一个鸳鸯锅,微辣。",
+     "hanzi": "我们要一个鸳鸯锅，微辣。",
      "pinyin": "wǒmen yào yí gè yuānyāng guō, wēi là.",
      "english": "We want a half-and-half pot, mildly spicy.",
      "numeric_pinyin": "wo3men5 yao4 yi2 ge4 yuan1yang1 guo1 wei1 la4",
@@ -435,7 +435,7 @@
     {
      "id": "u22-d2-5",
      "speaker": "them",
-     "hanzi": "好的。喝什么?",
+     "hanzi": "好的。喝什么？",
      "pinyin": "hǎo de. hē shénme?",
      "english": "OK. What to drink?",
      "numeric_pinyin": "hao3 de5 he1 shen2me5",
@@ -446,7 +446,7 @@
     {
      "id": "u22-d2-6",
      "speaker": "you",
-     "hanzi": "十瓶冰啤酒!干杯!",
+     "hanzi": "十瓶冰啤酒！干杯！",
      "pinyin": "shí píng bīng píjiǔ! gānbēi!",
      "english": "Ten cold beers! Cheers!",
      "numeric_pinyin": "shi2 ping2 bing1 pi2jiu3 gan1bei1",
@@ -463,7 +463,7 @@
     {
      "id": "u22-d3-1",
      "speaker": "you",
-     "hanzi": "你好,我有预订。这是我的护照。",
+     "hanzi": "你好，我有预订。这是我的护照。",
      "pinyin": "nǐ hǎo, wǒ yǒu yùdìng. zhè shì wǒ de hùzhào.",
      "english": "Hi, I have a reservation. Here's my passport.",
      "numeric_pinyin": "ni3 hao3 wo3 you3 yu4ding4 zhe4 shi4 wo3 de5 hu4zhao4",
@@ -474,7 +474,7 @@
     {
      "id": "u22-d3-2",
      "speaker": "them",
-     "hanzi": "好的。明天几点退房?",
+     "hanzi": "好的。明天几点退房？",
      "pinyin": "hǎo de. míngtiān jǐ diǎn tuì fáng?",
      "english": "OK. What time do you check out tomorrow?",
      "numeric_pinyin": "hao3 de5 ming2tian1 ji3 dian3 tui4 fang2",
@@ -485,7 +485,7 @@
     {
      "id": "u22-d3-3",
      "speaker": "you",
-     "hanzi": "十二点。可以寄存行李吗?",
+     "hanzi": "十二点。可以寄存行李吗？",
      "pinyin": "shí'èr diǎn. kěyǐ jìcún xíngli ma?",
      "english": "Twelve. Can I store my luggage?",
      "numeric_pinyin": "shi2 er4 dian3 ke3yi3 ji4cun2 xing2li5 ma5",
@@ -507,7 +507,7 @@
     {
      "id": "u22-d3-5",
      "speaker": "you",
-     "hanzi": "太好了,谢谢!",
+     "hanzi": "太好了，谢谢！",
      "pinyin": "tài hǎo le, xièxie!",
      "english": "Great, thanks!",
      "numeric_pinyin": "tai4 hao3 le5 xie4xie5",

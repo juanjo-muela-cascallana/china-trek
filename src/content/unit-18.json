@@ -8,7 +8,7 @@
  "items": [
   {
    "id": "u18-01",
-   "hanzi": "可以拍照吗?",
+   "hanzi": "可以拍照吗？",
    "pinyin": "kěyǐ pāizhào ma?",
    "english": "can I take photos?",
    "unit": "u18",
@@ -44,7 +44,7 @@
   },
   {
    "id": "u18-04",
-   "hanzi": "可以帮我们拍张照吗?",
+   "hanzi": "可以帮我们拍张照吗？",
    "pinyin": "kěyǐ bāng wǒmen pāi zhāng zhào ma?",
    "english": "could you take a photo of us?",
    "unit": "u18",
@@ -57,7 +57,7 @@
   },
   {
    "id": "u18-05",
-   "hanzi": "可以跟你拍张照吗?",
+   "hanzi": "可以跟你拍张照吗？",
    "pinyin": "kěyǐ gēn nǐ pāi zhāng zhào ma?",
    "english": "can I take a photo with you?",
    "unit": "u18",
@@ -71,7 +71,7 @@
   },
   {
    "id": "u18-06",
-   "hanzi": "一起拍吧!",
+   "hanzi": "一起拍吧！",
    "pinyin": "yìqǐ pāi ba!",
    "english": "let's take one together!",
    "unit": "u18",
@@ -96,7 +96,7 @@
   },
   {
    "id": "u18-08",
-   "hanzi": "茄子!",
+   "hanzi": "茄子！",
    "pinyin": "qiézi!",
    "english": "cheese!",
    "unit": "u18",
@@ -110,7 +110,7 @@
   },
   {
    "id": "u18-09",
-   "hanzi": "一,二,三!",
+   "hanzi": "一，二，三！",
    "pinyin": "yī, èr, sān!",
    "english": "one, two, three!",
    "unit": "u18",
@@ -187,7 +187,7 @@
   },
   {
    "id": "u18-15",
-   "hanzi": "好看!",
+   "hanzi": "好看！",
    "pinyin": "hǎokàn!",
    "english": "looks great!",
    "unit": "u18",
@@ -200,7 +200,7 @@
   },
   {
    "id": "u18-16",
-   "hanzi": "拍得真好!",
+   "hanzi": "拍得真好！",
    "pinyin": "pāi de zhēn hǎo!",
    "english": "great photo!",
    "unit": "u18",
@@ -318,7 +318,7 @@
   },
   {
    "id": "u18-25",
-   "hanzi": "笑一笑!",
+   "hanzi": "笑一笑！",
    "pinyin": "xiào yí xiào!",
    "english": "smile!",
    "unit": "u18",
@@ -338,7 +338,7 @@
     {
      "id": "u18-d1-1",
      "speaker": "you",
-     "hanzi": "你好,可以帮我们拍张照吗?",
+     "hanzi": "你好，可以帮我们拍张照吗？",
      "pinyin": "nǐ hǎo, kěyǐ bāng wǒmen pāi zhāng zhào ma?",
      "english": "Hi, could you take a photo of us?",
      "numeric_pinyin": "ni3 hao3 ke3yi3 bang1 wo3men5 pai1 zhang1 zhao4 ma5",
@@ -349,7 +349,7 @@
     {
      "id": "u18-d1-2",
      "speaker": "them",
-     "hanzi": "可以!一,二,三,茄子!",
+     "hanzi": "可以！一，二，三，茄子！",
      "pinyin": "kěyǐ! yī, èr, sān, qiézi!",
      "english": "Sure! One, two, three, cheese!",
      "numeric_pinyin": "ke3yi3 yi1 er4 san1 qie2zi5",
@@ -360,7 +360,7 @@
     {
      "id": "u18-d1-3",
      "speaker": "you",
-     "hanzi": "谢谢!可以把山拍进去吗?",
+     "hanzi": "谢谢！可以把山拍进去吗？",
      "pinyin": "xièxie! kěyǐ bǎ shān pāi jìnqu ma?",
      "english": "Thanks! Can you get the mountain in?",
      "numeric_pinyin": "xie4xie5 ke3yi3 ba3 shan1 pai1 jin4qu5 ma5",
@@ -371,7 +371,7 @@
     {
      "id": "u18-d1-4",
      "speaker": "them",
-     "hanzi": "好,再拍一张。",
+     "hanzi": "好，再拍一张。",
      "pinyin": "hǎo, zài pāi yì zhāng.",
      "english": "OK, one more.",
      "numeric_pinyin": "hao3 zai4 pai1 yi4 zhang1",
@@ -382,7 +382,7 @@
     {
      "id": "u18-d1-5",
      "speaker": "you",
-     "hanzi": "拍得真好!谢谢!",
+     "hanzi": "拍得真好！谢谢！",
      "pinyin": "pāi de zhēn hǎo! xièxie!",
      "english": "Great photo! Thanks!",
      "numeric_pinyin": "pai1 de5 zhen1 hao3 xie4xie5",

@@ -8,7 +8,7 @@
  "items": [
   {
    "id": "u17-01",
-   "hanzi": "干杯!",
+   "hanzi": "干杯！",
    "pinyin": "gānbēi!",
    "english": "cheers! (bottoms up)",
    "unit": "u17",
@@ -199,7 +199,7 @@
   },
   {
    "id": "u17-16",
-   "hanzi": "我们去唱歌吧!",
+   "hanzi": "我们去唱歌吧！",
    "pinyin": "wǒmen qù chàng gē ba!",
    "english": "let's go sing!",
    "unit": "u17",
@@ -212,7 +212,7 @@
   },
   {
    "id": "u17-17",
-   "hanzi": "你唱得真好!",
+   "hanzi": "你唱得真好！",
    "pinyin": "nǐ chàng de zhēn hǎo!",
    "english": "you sing really well!",
    "unit": "u17",
@@ -250,7 +250,7 @@
   },
   {
    "id": "u17-20",
-   "hanzi": "祝你健康!",
+   "hanzi": "祝你健康！",
    "pinyin": "zhù nǐ jiànkāng!",
    "english": "to your health!",
    "unit": "u17",
@@ -263,7 +263,7 @@
   },
   {
    "id": "u17-21",
-   "hanzi": "为我们的友谊干杯!",
+   "hanzi": "为我们的友谊干杯！",
    "pinyin": "wèi wǒmen de yǒuyì gānbēi!",
    "english": "to our friendship!",
    "unit": "u17",
@@ -276,7 +276,7 @@
   },
   {
    "id": "u17-22",
-   "hanzi": "生日快乐!",
+   "hanzi": "生日快乐！",
    "pinyin": "shēngrì kuàilè!",
    "english": "happy birthday!",
    "unit": "u17",
@@ -289,7 +289,7 @@
   },
   {
    "id": "u17-23",
-   "hanzi": "太开心了!",
+   "hanzi": "太开心了！",
    "pinyin": "tài kāixīn le!",
    "english": "so much fun! / so happy!",
    "unit": "u17",
@@ -302,7 +302,7 @@
   },
   {
    "id": "u17-24",
-   "hanzi": "再来一轮!",
+   "hanzi": "再来一轮！",
    "pinyin": "zài lái yì lún!",
    "english": "another round!",
    "unit": "u17",
@@ -315,7 +315,7 @@
   },
   {
    "id": "u17-25",
-   "hanzi": "走吧!",
+   "hanzi": "走吧！",
    "pinyin": "zǒu ba!",
    "english": "let's go!",
    "unit": "u17",
@@ -362,7 +362,7 @@
     {
      "id": "u17-d1-1",
      "speaker": "them",
-     "hanzi": "来,干杯!",
+     "hanzi": "来，干杯！",
      "pinyin": "lái, gānbēi!",
      "english": "Come on, cheers!",
      "numeric_pinyin": "lai2 gan1bei1",
@@ -373,7 +373,7 @@
     {
      "id": "u17-d1-2",
      "speaker": "you",
-     "hanzi": "干杯!为我们的友谊干杯!",
+     "hanzi": "干杯！为我们的友谊干杯！",
      "pinyin": "gānbēi! wèi wǒmen de yǒuyì gānbēi!",
      "english": "Cheers! To our friendship!",
      "numeric_pinyin": "gan1bei1 wei4 wo3men5 de5 you3yi4 gan1bei1",
@@ -384,7 +384,7 @@
     {
      "id": "u17-d1-3",
      "speaker": "them",
-     "hanzi": "再来一瓶?",
+     "hanzi": "再来一瓶？",
      "pinyin": "zài lái yì píng?",
      "english": "Another bottle?",
      "numeric_pinyin": "zai4 lai2 yi4 ping2",
@@ -395,7 +395,7 @@
     {
      "id": "u17-d1-4",
      "speaker": "you",
-     "hanzi": "我喝多了……随意吧!",
+     "hanzi": "我喝多了……随意吧！",
      "pinyin": "wǒ hē duō le … suíyì ba!",
      "english": "I've had too much... let's just sip!",
      "numeric_pinyin": "wo3 he1 duo1 le5 sui2yi4 ba5",
@@ -406,7 +406,7 @@
     {
      "id": "u17-d1-5",
      "speaker": "them",
-     "hanzi": "哈哈,好!我们去唱歌吧!",
+     "hanzi": "哈哈，好！我们去唱歌吧！",
      "pinyin": "hāhā, hǎo! wǒmen qù chàng gē ba!",
      "english": "Haha, OK! Let's go sing!",
      "numeric_pinyin": "ha1ha1 hao3 wo3men5 qu4 chang4 ge1 ba5",

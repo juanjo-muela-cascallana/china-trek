@@ -85,7 +85,7 @@ export function AuthScreen({ onOpenKit }: { onOpenKit: () => void }) {
 
   return (
     <div className="ink-bg min-h-dvh">
-      <div className="relative overflow-hidden bg-berkeley px-6 pb-6 pt-10 text-white safe-top">
+      <div className="relative overflow-hidden bg-berkeley px-6 pb-14 pt-10 text-white safe-top">
         <Lantern size={30} className="animate-sway absolute left-5 top-0" />
         <Lantern size={24} className="animate-sway absolute right-8 top-0 [animation-delay:1s]" />
         <div className="mx-auto flex max-w-md flex-col items-center text-center">

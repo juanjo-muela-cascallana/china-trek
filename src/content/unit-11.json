@@ -8,7 +8,7 @@
  "items": [
   {
    "id": "u11-01",
-   "hanzi": "太贵了!",
+   "hanzi": "太贵了！",
    "pinyin": "tài guì le!",
    "english": "too expensive!",
    "unit": "u11",
@@ -58,7 +58,7 @@
   },
   {
    "id": "u11-05",
-   "hanzi": "能便宜点吗?",
+   "hanzi": "能便宜点吗？",
    "pinyin": "néng piányi diǎn ma?",
    "english": "can you make it cheaper?",
    "unit": "u11",
@@ -71,7 +71,7 @@
   },
   {
    "id": "u11-06",
-   "hanzi": "打折吗?",
+   "hanzi": "打折吗？",
    "pinyin": "dǎzhé ma?",
    "english": "is there a discount?",
    "unit": "u11",
@@ -96,7 +96,7 @@
   },
   {
    "id": "u11-08",
-   "hanzi": "最低多少?",
+   "hanzi": "最低多少？",
    "pinyin": "zuì dī duōshao?",
    "english": "what's your lowest price?",
    "unit": "u11",
@@ -109,7 +109,7 @@
   },
   {
    "id": "u11-09",
-   "hanzi": "一百块,可以吗?",
+   "hanzi": "一百块，可以吗？",
    "pinyin": "yìbǎi kuài, kěyǐ ma?",
    "english": "100 yuan, OK?",
    "unit": "u11",
@@ -148,7 +148,7 @@
   },
   {
    "id": "u11-12",
-   "hanzi": "可以试试吗?",
+   "hanzi": "可以试试吗？",
    "pinyin": "kěyǐ shìshi ma?",
    "english": "can I try it on?",
    "unit": "u11",
@@ -161,7 +161,7 @@
   },
   {
    "id": "u11-13",
-   "hanzi": "有大一点的吗?",
+   "hanzi": "有大一点的吗？",
    "pinyin": "yǒu dà yìdiǎn de ma?",
    "english": "do you have a bigger one?",
    "unit": "u11",
@@ -174,7 +174,7 @@
   },
   {
    "id": "u11-14",
-   "hanzi": "有小一点的吗?",
+   "hanzi": "有小一点的吗？",
    "pinyin": "yǒu xiǎo yìdiǎn de ma?",
    "english": "do you have a smaller one?",
    "unit": "u11",
@@ -219,7 +219,7 @@
   },
   {
    "id": "u11-18",
-   "hanzi": "有别的颜色吗?",
+   "hanzi": "有别的颜色吗？",
    "pinyin": "yǒu bié de yánsè ma?",
    "english": "do you have other colors?",
    "unit": "u11",
@@ -351,7 +351,7 @@
   },
   {
    "id": "u11-29",
-   "hanzi": "要袋子吗?",
+   "hanzi": "要袋子吗？",
    "pinyin": "yào dàizi ma?",
    "english": "do you need a bag?",
    "unit": "u11",
@@ -384,7 +384,7 @@
     {
      "id": "u11-d1-1",
      "speaker": "you",
-     "hanzi": "这个多少钱?",
+     "hanzi": "这个多少钱？",
      "pinyin": "zhège duōshao qián?",
      "english": "How much is this?",
      "numeric_pinyin": "zhe4ge5 duo1shao5 qian2",
@@ -406,7 +406,7 @@
     {
      "id": "u11-d1-3",
      "speaker": "you",
-     "hanzi": "太贵了!一百块,可以吗?",
+     "hanzi": "太贵了！一百块，可以吗？",
      "pinyin": "tài guì le! yìbǎi kuài, kěyǐ ma?",
      "english": "Too expensive! 100 OK?",
      "numeric_pinyin": "tai4 gui4 le5 yi4bai3 kuai4 ke3yi3 ma5",
@@ -417,7 +417,7 @@
     {
      "id": "u11-d1-4",
      "speaker": "them",
-     "hanzi": "不行,一百五。",
+     "hanzi": "不行，一百五。",
      "pinyin": "bù xíng, yìbǎi wǔ.",
      "english": "No way, 150.",
      "numeric_pinyin": "bu4 xing2 yi4bai3 wu3",
@@ -439,7 +439,7 @@
     {
      "id": "u11-d1-6",
      "speaker": "them",
-     "hanzi": "好好好,一百二!",
+     "hanzi": "好好好，一百二！",
      "pinyin": "hǎo hǎo hǎo, yìbǎi èr!",
      "english": "OK OK, 120!",
      "numeric_pinyin": "hao3 hao3 hao3 yi4bai3 er4",

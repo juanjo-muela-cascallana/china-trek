@@ -157,7 +157,7 @@
   },
   {
    "id": "u08-13",
-   "hanzi": "太辣了!",
+   "hanzi": "太辣了！",
    "pinyin": "tài là le!",
    "english": "too spicy!",
    "unit": "u08",
@@ -398,7 +398,7 @@
     {
      "id": "u08-d1-1",
      "speaker": "them",
-     "hanzi": "要什么锅底?",
+     "hanzi": "要什么锅底？",
      "pinyin": "yào shénme guōdǐ?",
      "english": "Which broth?",
      "numeric_pinyin": "yao4 shen2me5 guo1di3",
@@ -420,18 +420,18 @@
     {
      "id": "u08-d1-3",
      "speaker": "them",
-     "hanzi": "红汤要几辣?",
-     "pinyin": "hóngtāng yào jǐ là?",
+     "hanzi": "红汤要什么辣度？",
+     "pinyin": "hóngtāng yào shénme làdù?",
      "english": "How spicy for the red broth?",
-     "numeric_pinyin": "hong2tang1 yao4 ji3 la4",
-     "tts": "红汤要几辣?",
+     "numeric_pinyin": "hong2tang1 yao4 shen2me5 la4du4",
+     "tts": "红汤要什么辣度?",
      "audio": "audio/u08-d1-3.mp3",
      "audio_slow": "audio/u08-d1-3-slow.mp3"
     },
     {
      "id": "u08-d1-4",
      "speaker": "you",
-     "hanzi": "微辣,谢谢。",
+     "hanzi": "微辣，谢谢。",
      "pinyin": "wēi là, xièxie.",
      "english": "Mild, thanks.",
      "numeric_pinyin": "wei1 la4 xie4xie5",
@@ -442,7 +442,7 @@
     {
      "id": "u08-d1-5",
      "speaker": "them",
-     "hanzi": "好。要点什么菜?",
+     "hanzi": "好。要点什么菜？",
      "pinyin": "hǎo. yào diǎn shénme cài?",
      "english": "OK. What would you like to order?",
      "numeric_pinyin": "hao3 yao4 dian3 shen2me5 cai4",
@@ -453,7 +453,7 @@
     {
      "id": "u08-d1-6",
      "speaker": "you",
-     "hanzi": "毛肚、牛肉、土豆,还有豆腐。",
+     "hanzi": "毛肚、牛肉、土豆，还有豆腐。",
      "pinyin": "máodǔ, niúròu, tǔdòu, hái yǒu dòufu.",
      "english": "Tripe, beef, potato and tofu.",
      "numeric_pinyin": "mao2du3 niu2rou4 tu3dou4 hai2 you3 dou4fu5",

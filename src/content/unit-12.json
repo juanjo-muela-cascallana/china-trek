@@ -19,7 +19,7 @@
   },
   {
    "id": "u12-02",
-   "hanzi": "现在几点?",
+   "hanzi": "现在几点？",
    "pinyin": "xiànzài jǐ diǎn?",
    "english": "what time is it now?",
    "unit": "u12",
@@ -270,7 +270,7 @@
   },
   {
    "id": "u12-23",
-   "hanzi": "几点开门?",
+   "hanzi": "几点开门？",
    "pinyin": "jǐ diǎn kāi mén?",
    "english": "what time do you open?",
    "unit": "u12",
@@ -283,7 +283,7 @@
   },
   {
    "id": "u12-24",
-   "hanzi": "几点关门?",
+   "hanzi": "几点关门？",
    "pinyin": "jǐ diǎn guān mén?",
    "english": "what time do you close?",
    "unit": "u12",
@@ -296,7 +296,7 @@
   },
   {
    "id": "u12-25",
-   "hanzi": "要多长时间?",
+   "hanzi": "要多长时间？",
    "pinyin": "yào duō cháng shíjiān?",
    "english": "how long does it take?",
    "unit": "u12",
@@ -309,7 +309,7 @@
   },
   {
    "id": "u12-26",
-   "hanzi": "我们几点见?",
+   "hanzi": "我们几点见？",
    "pinyin": "wǒmen jǐ diǎn jiàn?",
    "english": "what time shall we meet?",
    "unit": "u12",
@@ -382,7 +382,7 @@
     {
      "id": "u12-d1-1",
      "speaker": "you",
-     "hanzi": "明天我们几点见?",
+     "hanzi": "明天我们几点见？",
      "pinyin": "míngtiān wǒmen jǐ diǎn jiàn?",
      "english": "What time do we meet tomorrow?",
      "numeric_pinyin": "ming2tian1 wo3men5 ji3 dian3 jian4",
@@ -393,7 +393,7 @@
     {
      "id": "u12-d1-2",
      "speaker": "them",
-     "hanzi": "早上八点半,在大堂。",
+     "hanzi": "早上八点半，在大堂。",
      "pinyin": "zǎoshang bā diǎn bàn, zài dàtáng.",
      "english": "8:30 a.m., in the lobby.",
      "numeric_pinyin": "zao3shang5 ba1 dian3 ban4 zai4 da4tang2",
@@ -404,7 +404,7 @@
     {
      "id": "u12-d1-3",
      "speaker": "you",
-     "hanzi": "博物馆几点开门?",
+     "hanzi": "博物馆几点开门？",
      "pinyin": "bówùguǎn jǐ diǎn kāi mén?",
      "english": "What time does the museum open?",
      "numeric_pinyin": "bo2wu4guan3 ji3 dian3 kai1 men2",
@@ -426,7 +426,7 @@
     {
      "id": "u12-d1-5",
      "speaker": "you",
-     "hanzi": "好,不要迟到!",
+     "hanzi": "好，不要迟到！",
      "pinyin": "hǎo, bú yào chídào!",
      "english": "OK, don't be late!",
      "numeric_pinyin": "hao3 bu2 yao4 chi2dao4",

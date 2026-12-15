@@ -54,6 +54,65 @@ export function seededRng(seed: number): () => number {
   }
 }
 
+/**
+ * Near-synonyms that are both "right" in real life: never offer one as a
+ * wrong option for another (e.g. 不客气 vs 没事 for "you're welcome").
+ */
+export const SYNONYM_GROUPS: string[][] = [
+  ['谢谢', '谢谢你', '非常感谢', '谢谢你的帮助', '辛苦了'],
+  ['不客气', '没事', '没关系', '没问题', '没关系，下次吧', '别担心'],
+  ['对不起', '不好意思', '真对不起', '是我的错', '不好意思，我不是故意的'],
+  ['你好', '您好', '大家好'],
+  ['再见', '拜拜', '中国，再见！'],
+  ['是', '对', '好', '好的', '可以', '要得'],
+  ['不是', '不对'],
+  ['太好了！', '太棒了', '好厉害！', '太酷了！', '巴适', '这次旅行太棒了', '太开心了！'],
+  ['好吃！', '中国菜太好吃了！'],
+  ['好看！', '拍得真好！', '太美了！', '风景真漂亮！'],
+  ['买单', '结账'],
+  ['厕所', '洗手间', '卫生间'],
+  ['左转', '往左拐'],
+  ['右转', '往右拐'],
+  ['出租车', '滴滴'],
+  ['在这里停', '请在这儿停车'],
+  ['干杯！', '敬你一杯', '祝你健康！', '为我们的友谊干杯！'],
+  ['我听不懂', '我不会说中文'],
+  ['一路平安', '一路顺风'],
+  ['索道', '缆车'],
+  ['二', '两'],
+  ['块', '元', '人民币'],
+  ['多少钱？', '一共多少钱？', '门票多少钱？'],
+  ['便宜一点吧', '能便宜点吗？', '最低多少？'],
+  ['走路要多久？', '要多长时间？', '到山顶要多久？', '去机场要多长时间？'],
+  ['小心', '小心台阶'],
+  ['我不舒服', '我生病了'],
+  ['救命！', '帮帮我', '你能帮我吗？'],
+  ['叫救护车！', '打120'],
+  ['照片', '拍照'],
+  ['我扫你', '我扫你的微信'],
+  ['付好了', '我来付', '我请客'],
+  ['我想去……', '我要去……'],
+  ['我要这个', '我买这个'],
+  ['我不要', '我不买'],
+  ['爬山', '上山'],
+  ['我累了', '休息一下吧'],
+  ['微信', '微信支付'],
+  ['地铁', '地铁站'],
+  ['火车', '高铁'],
+  ['肉', '猪肉'],
+  ['辣', '麻辣'],
+  ['加油！', '祝你好运'],
+  ['我喝多了', '随意'],
+  ['再来一个', '再来一轮！'],
+]
+const GROUP_OF = new Map<string, number>()
+SYNONYM_GROUPS.forEach((g, i) => g.forEach((h) => GROUP_OF.set(h, i)))
+
+export function areSynonyms(a: Item, b: Item): boolean {
+  const ga = GROUP_OF.get(a.hanzi)
+  return ga !== undefined && ga === GROUP_OF.get(b.hanzi)
+}
+
 function pickDistractors(item: Item, pool: Item[], n: number, rng: () => number): Item[] {
   const seenEn = new Set([item.english.toLowerCase()])
   const seenHz = new Set([item.hanzi])
@@ -65,7 +124,7 @@ function pickDistractors(item: Item, pool: Item[], n: number, rng: () => number)
     for (const p of group) {
       if (out.length >= n) break
       const en = p.english.toLowerCase()
-      if (p.id === item.id || seenEn.has(en) || seenHz.has(p.hanzi)) continue
+      if (p.id === item.id || seenEn.has(en) || seenHz.has(p.hanzi) || areSynonyms(item, p)) continue
       seenEn.add(en)
       seenHz.add(p.hanzi)
       out.push(p)

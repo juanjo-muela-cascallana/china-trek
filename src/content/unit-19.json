@@ -21,7 +21,7 @@
   },
   {
    "id": "u19-02",
-   "hanzi": "你能帮我吗?",
+   "hanzi": "你能帮我吗？",
    "pinyin": "nǐ néng bāng wǒ ma?",
    "english": "can you help me?",
    "unit": "u19",
@@ -215,7 +215,7 @@
   },
   {
    "id": "u19-17",
-   "hanzi": "不好意思,我不是故意的",
+   "hanzi": "不好意思，我不是故意的",
    "pinyin": "bù hǎoyìsi, wǒ bú shì gùyì de",
    "english": "sorry, I didn't mean it",
    "unit": "u19",
@@ -294,7 +294,7 @@
   },
   {
    "id": "u19-23",
-   "hanzi": "可以用翻译软件吗?",
+   "hanzi": "可以用翻译软件吗？",
    "pinyin": "kěyǐ yòng fānyì ruǎnjiàn ma?",
    "english": "can we use a translation app?",
    "unit": "u19",
@@ -381,7 +381,7 @@
   },
   {
    "id": "u19-30",
-   "hanzi": "没关系,下次吧",
+   "hanzi": "没关系，下次吧",
    "pinyin": "méi guānxi, xià cì ba",
    "english": "never mind, next time",
    "unit": "u19",
@@ -401,7 +401,7 @@
     {
      "id": "u19-d1-1",
      "speaker": "you",
-     "hanzi": "服务员,不好意思,这不是我点的。",
+     "hanzi": "服务员，不好意思，这不是我点的。",
      "pinyin": "fúwùyuán, bù hǎoyìsi, zhè bú shì wǒ diǎn de.",
      "english": "Excuse me, this isn't what I ordered.",
      "numeric_pinyin": "fu2wu4yuan2 bu4 hao3yi4si5 zhe4 bu2 shi4 wo3 dian3 de5",
@@ -412,7 +412,7 @@
     {
      "id": "u19-d1-2",
      "speaker": "them",
-     "hanzi": "啊,对不起!你点的是什么?",
+     "hanzi": "啊，对不起！你点的是什么？",
      "pinyin": "a, duìbuqǐ! nǐ diǎn de shì shénme?",
      "english": "Oh, sorry! What did you order?",
      "numeric_pinyin": "a5 dui4bu5qi3 ni3 dian3 de5 shi4 shen2me5",
@@ -434,7 +434,7 @@
     {
      "id": "u19-d1-4",
      "speaker": "them",
-     "hanzi": "好的,马上来。",
+     "hanzi": "好的，马上来。",
      "pinyin": "hǎo de, mǎshàng lái.",
      "english": "OK, coming right away.",
      "numeric_pinyin": "hao3 de5 ma3shang4 lai2",
@@ -445,7 +445,7 @@
     {
      "id": "u19-d1-5",
      "speaker": "you",
-     "hanzi": "没关系,谢谢。",
+     "hanzi": "没关系，谢谢。",
      "pinyin": "méi guānxi, xièxie.",
      "english": "No problem, thanks.",
      "numeric_pinyin": "mei2 guan1xi5 xie4xie5",

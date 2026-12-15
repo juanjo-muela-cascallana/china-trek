@@ -294,7 +294,7 @@
   },
   {
    "id": "u09-24",
-   "hanzi": "这个里面有……吗?",
+   "hanzi": "这个里面有……吗？",
    "pinyin": "zhège lǐmiàn yǒu … ma?",
    "english": "does this have … in it?",
    "unit": "u09",
@@ -307,7 +307,7 @@
   },
   {
    "id": "u09-25",
-   "hanzi": "这个有花生吗?",
+   "hanzi": "这个有花生吗？",
    "pinyin": "zhège yǒu huāshēng ma?",
    "english": "does this have peanuts?",
    "unit": "u09",
@@ -380,7 +380,7 @@
     {
      "id": "u09-d1-1",
      "speaker": "you",
-     "hanzi": "你好,我对花生过敏,很严重。",
+     "hanzi": "你好，我对花生过敏，很严重。",
      "pinyin": "nǐ hǎo, wǒ duì huāshēng guòmǐn, hěn yánzhòng.",
      "english": "Hi, I'm allergic to peanuts, it's very serious.",
      "numeric_pinyin": "ni3 hao3 wo3 dui4 hua1sheng1 guo4min3 hen3 yan2zhong4",
@@ -391,7 +391,7 @@
     {
      "id": "u09-d1-2",
      "speaker": "them",
-     "hanzi": "好的。你要什么?",
+     "hanzi": "好的。你要什么？",
      "pinyin": "hǎo de. nǐ yào shénme?",
      "english": "OK. What would you like?",
      "numeric_pinyin": "hao3 de5 ni3 yao4 shen2me5",
@@ -402,7 +402,7 @@
     {
      "id": "u09-d1-3",
      "speaker": "you",
-     "hanzi": "这个有花生吗?",
+     "hanzi": "这个有花生吗？",
      "pinyin": "zhège yǒu huāshēng ma?",
      "english": "Does this have peanuts?",
      "numeric_pinyin": "zhe4ge5 you3 hua1sheng1 ma5",
@@ -424,7 +424,7 @@
     {
      "id": "u09-d1-5",
      "speaker": "you",
-     "hanzi": "那我要这个。不要香菜,谢谢。",
+     "hanzi": "那我要这个。不要香菜，谢谢。",
      "pinyin": "nà wǒ yào zhège. bú yào xiāngcài, xièxie.",
      "english": "Then I'll have this. No cilantro, thanks.",
      "numeric_pinyin": "na4 wo3 yao4 zhe4ge5 bu2 yao4 xiang1cai4 xie4xie5",
