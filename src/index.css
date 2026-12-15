@@ -1,0 +1,80 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-berkeley: #003262;
+  --color-berkeley-700: #00244a;
+  --color-berkeley-500: #2c5282;
+  --color-berkeley-100: #dfe8f3;
+  --color-gold: #fdb515;
+  --color-gold-600: #d99a00;
+  --color-gold-100: #fff3d6;
+  --color-cnred: #c8102e;
+  --color-cnred-100: #fde4e7;
+  --color-ink: #1d2433;
+  --color-paper: #fbf6ec;
+  --color-jade: #2e8b57;
+  --color-t1: #e53935;
+  --color-t2: #f57c00;
+  --color-t3: #2e9d48;
+  --color-t4: #1e6fd9;
+  --color-t5: #8a8f98;
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', 'Microsoft YaHei', sans-serif;
+  --font-han: 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+body {
+  @apply bg-paper text-ink font-sans antialiased;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: none;
+}
+.han {
+  font-family: var(--font-han);
+}
+.safe-top {
+  padding-top: max(env(safe-area-inset-top), 0.5rem);
+}
+.safe-bottom {
+  padding-bottom: max(env(safe-area-inset-bottom), 0.5rem);
+}
+.ink-bg {
+  background-image:
+    radial-gradient(ellipse at 20% 0%, rgba(0, 50, 98, 0.07), transparent 55%),
+    radial-gradient(ellipse at 90% 30%, rgba(200, 16, 46, 0.05), transparent 50%),
+    radial-gradient(ellipse at 50% 100%, rgba(253, 181, 21, 0.08), transparent 60%);
+}
+@keyframes pop {
+  0% { transform: scale(0.9); opacity: 0; }
+  60% { transform: scale(1.04); opacity: 1; }
+  100% { transform: scale(1); }
+}
+.animate-pop {
+  animation: pop 0.28s ease-out both;
+}
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-6px); }
+  75% { transform: translateX(6px); }
+}
+.animate-shake {
+  animation: shake 0.3s ease-in-out;
+}
+@keyframes sway {
+  0%, 100% { transform: rotate(-3deg); }
+  50% { transform: rotate(3deg); }
+}
+.animate-sway {
+  transform-origin: top center;
+  animation: sway 3s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .animate-pop, .animate-shake, .animate-sway { animation: none; }
+}
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 3px solid var(--color-gold);
+  outline-offset: 2px;
+}

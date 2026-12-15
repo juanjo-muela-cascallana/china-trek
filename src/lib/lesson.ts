@@ -1,0 +1,238 @@
+import type { Card } from './srs'
+import { isLearned } from './srs'
+import type { DialogueLine, Item, Unit } from './content'
+import { syllables, wordTiles, type Tone } from './pinyin'
+
+export type Exercise =
+  | { kind: 'intro'; item: Item }
+  | { kind: 'en2zh'; item: Item; options: Item[] }
+  | { kind: 'listen'; item: Item; options: Item[] }
+  | { kind: 'tone'; item: Item; options: Tone[][] }
+  | { kind: 'tiles'; item: Item; tiles: { hanzi: string; pinyin: string }[]; shuffled: number[] }
+  | { kind: 'speak'; item: Item }
+  | { kind: 'sign'; item: Item; options: Item[] }
+  | {
+      kind: 'dialogue'
+      dialogueTitle: string
+      context: DialogueLine[]
+      line: DialogueLine
+      options: DialogueLine[]
+    }
+
+export interface LessonOptions {
+  now: number
+  newCount?: number
+  reviewCount?: number
+  speechSupported?: boolean
+  rng?: () => number
+  allItems: Item[]
+  allUnits: Unit[]
+}
+
+export interface Lesson {
+  unitId: string | null
+  exercises: Exercise[]
+  newItemIds: string[]
+  reviewItemIds: string[]
+}
+
+export function shuffle<T>(arr: T[], rng: () => number): T[] {
+  const a = [...arr]
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(rng() * (i + 1))
+    ;[a[i], a[j]] = [a[j], a[i]]
+  }
+  return a
+}
+
+/** Small deterministic RNG for tests. */
+export function seededRng(seed: number): () => number {
+  let s = seed >>> 0
+  return () => {
+    s = (s * 1664525 + 1013904223) >>> 0
+    return s / 2 ** 32
+  }
+}
+
+function pickDistractors(item: Item, pool: Item[], n: number, rng: () => number): Item[] {
+  const seenEn = new Set([item.english.toLowerCase()])
+  const seenHz = new Set([item.hanzi])
+  const sameType = pool.filter((p) => p.type === item.type && p.unit === item.unit)
+  const sameTypeOther = pool.filter((p) => p.type === item.type && p.unit !== item.unit)
+  const rest = pool.filter((p) => p.type !== item.type)
+  const out: Item[] = []
+  for (const group of [shuffle(sameType, rng), shuffle(sameTypeOther, rng), shuffle(rest, rng)]) {
+    for (const p of group) {
+      if (out.length >= n) break
+      const en = p.english.toLowerCase()
+      if (p.id === item.id || seenEn.has(en) || seenHz.has(p.hanzi)) continue
+      seenEn.add(en)
+      seenHz.add(p.hanzi)
+      out.push(p)
+    }
+  }
+  return out
+}
+
+function toneOptions(item: Item, rng: () => number): Tone[][] | null {
+  const t = syllables(item.numeric_pinyin).map((s) => s.tone)
+  if (t.length < 1 || t.length > 2 || t.includes(5)) return null
+  const key = (x: Tone[]) => x.join('')
+  const opts = new Map<string, Tone[]>([[key(t), t]])
+  const all: Tone[] = [1, 2, 3, 4]
+  let guard = 0
+  while (opts.size < 4 && guard++ < 100) {
+    const cand: Tone[] = t.map((x) => (rng() < 0.6 ? all[Math.floor(rng() * 4)] : x)) as Tone[]
+    // make the hardest contrast (2 vs 3) appear often
+    if (rng() < 0.35) {
+      const i = Math.floor(rng() * cand.length)
+      if (cand[i] === 2) cand[i] = 3
+      else if (cand[i] === 3) cand[i] = 2
+    }
+    opts.set(key(cand), cand)
+  }
+  return shuffle([...opts.values()], rng)
+}
+
+/** Pick the best exercise for testing an item, based on how well it is known. */
+export function testExercise(
+  item: Item,
+  card: Card | undefined,
+  opts: LessonOptions,
+  rng: () => number,
+  allow: { speak: boolean; tone: boolean; tiles: boolean },
+): Exercise {
+  const pool = opts.allItems
+  if (item.type === 'sign') return { kind: 'sign', item, options: shuffle([item, ...pickDistractors(item, pool, 3, rng)], rng) }
+  const reps = card?.reps ?? 0
+  const candidates: Exercise['kind'][] = ['en2zh', 'listen']
+  if (reps >= 1) {
+    if (allow.tone && toneOptions(item, rng)) candidates.push('tone')
+    const tiles = item.type === 'phrase' ? wordTiles(item.hanzi, item.pinyin, item.numeric_pinyin) : null
+    if (allow.tiles && tiles && tiles.length >= 3 && tiles.length <= 8) candidates.push('tiles', 'tiles')
+    if (allow.speak && opts.speechSupported && item.type === 'phrase') candidates.push('speak')
+  } else {
+    // first test right after the intro: recognition first
+    if (allow.tone && toneOptions(item, rng) && rng() < 0.3) candidates.push('tone')
+  }
+  const kind = candidates[Math.floor(rng() * candidates.length)]
+  switch (kind) {
+    case 'tone':
+      return { kind, item, options: toneOptions(item, rng)! }
+    case 'tiles': {
+      const tiles = wordTiles(item.hanzi, item.pinyin, item.numeric_pinyin)!
+      let shuffled = shuffle(tiles.map((_, i) => i), rng)
+      if (shuffled.every((v, i) => v === i)) shuffled = [...shuffled].reverse()
+      return { kind, item, tiles, shuffled }
+    }
+    case 'speak':
+      return { kind, item }
+    case 'listen':
+      return { kind, item, options: shuffle([item, ...pickDistractors(item, pool, 3, rng)], rng) }
+    default:
+      return { kind: 'en2zh', item, options: shuffle([item, ...pickDistractors(item, pool, 3, rng)], rng) }
+  }
+}
+
+function dialogueExercise(unit: Unit, units: Unit[], rng: () => number): Exercise | null {
+  if (!unit.dialogues.length) return null
+  const d = unit.dialogues[Math.floor(rng() * unit.dialogues.length)]
+  const youIdx = d.lines.map((l, i) => (l.speaker === 'you' && i > 0 ? i : -1)).filter((i) => i > 0)
+  if (!youIdx.length) return null
+  const idx = youIdx[Math.floor(rng() * youIdx.length)]
+  const line = d.lines[idx]
+  const others = shuffle(
+    units.flatMap((u) => u.dialogues.flatMap((x) => x.lines)).filter((l) => l.speaker === 'you' && l.hanzi !== line.hanzi && !d.lines.includes(l)),
+    rng,
+  ).slice(0, 2)
+  return {
+    kind: 'dialogue',
+    dialogueTitle: d.title,
+    context: d.lines.slice(Math.max(0, idx - 2), idx),
+    line,
+    options: shuffle([line, ...others], rng),
+  }
+}
+
+/**
+ * Build a lesson: ~5 new items from the unit (intro + test), due reviews from
+ * any unit, and a role-play line. Wrong answers are repeated at the end by the
+ * lesson player, not here.
+ */
+export function buildLesson(unit: Unit | null, cards: Record<string, Card>, opts: LessonOptions): Lesson {
+  const rng = opts.rng ?? Math.random
+  const now = opts.now
+  const newCount = opts.newCount ?? (unit?.items[0]?.type === 'sign' ? 6 : 5)
+  const reviewTarget = opts.reviewCount ?? 4
+  const byId = Object.fromEntries(opts.allItems.map((i) => [i.id, i]))
+
+  const newItems = unit ? unit.items.filter((i) => !isLearned(cards[i.id])).slice(0, newCount) : []
+
+  // due reviews: current unit first, then oldest due
+  const due = Object.entries(cards)
+    .filter(([id, c]) => c.due_at <= now && byId[id] && !newItems.some((n) => n.id === id))
+    .sort(([a, ca], [b, cb]) => {
+      const ua = unit && byId[a].unit === unit.id ? 0 : 1
+      const ub = unit && byId[b].unit === unit.id ? 0 : 1
+      return ua - ub || ca.due_at - cb.due_at
+    })
+    .map(([id]) => byId[id])
+  let reviews = due.slice(0, newItems.length ? reviewTarget : reviewTarget + 6)
+
+  // unit already finished and nothing due: practise the weakest items of the unit
+  if (unit && !newItems.length && reviews.length < 6) {
+    const weakest = [...unit.items]
+      .filter((i) => !reviews.includes(i))
+      .sort((a, b) => (cards[a.id]?.interval_days ?? 0) - (cards[b.id]?.interval_days ?? 0) || rng() - 0.5)
+      .slice(0, 10 - reviews.length)
+    reviews = [...reviews, ...weakest]
+  }
+
+  const exercises: Exercise[] = []
+  const allow = { speak: true, tone: true, tiles: true }
+  let speakUsed = false
+  const testFor = (item: Item) => {
+    const ex = testExercise(item, cards[item.id], opts, rng, { ...allow, speak: !speakUsed })
+    if (ex.kind === 'speak') speakUsed = true
+    return ex
+  }
+
+  // interleave: intro A, intro B, test A, review, intro C, test B, review ...
+  const pendingTests: Item[] = []
+  const reviewQueue = shuffle(reviews, rng)
+  newItems.forEach((item, i) => {
+    exercises.push({ kind: 'intro', item })
+    if (i >= 1 && pendingTests.length) exercises.push(testFor(pendingTests.shift()!))
+    pendingTests.push(item)
+    if (reviewQueue.length && i % 2 === 1) exercises.push(testFor(reviewQueue.shift()!))
+  })
+  while (pendingTests.length || reviewQueue.length) {
+    if (pendingTests.length) exercises.push(testFor(pendingTests.shift()!))
+    if (reviewQueue.length) exercises.push(testFor(reviewQueue.shift()!))
+  }
+  if (unit) {
+    const d = dialogueExercise(unit, opts.allUnits, rng)
+    if (d) exercises.splice(Math.max(1, exercises.length - 1), 0, d)
+  }
+
+  return {
+    unitId: unit?.id ?? null,
+    exercises,
+    newItemIds: newItems.map((i) => i.id),
+    reviewItemIds: reviews.map((i) => i.id),
+  }
+}
+
+/** Which unit should "Continue" open: first unit with unlearned items. */
+export function nextUnit(units: Unit[], cards: Record<string, Card>): Unit {
+  return units.find((u) => u.items.some((i) => !isLearned(cards[i.id]))) ?? units[units.length - 1]
+}
+
+export function unitProgress(unit: Unit, cards: Record<string, Card>): number {
+  const learned = unit.items.filter((i) => isLearned(cards[i.id])).length
+  return unit.items.length ? learned / unit.items.length : 0
+}
+
+export function exerciseItemId(ex: Exercise): string | null {
+  return ex.kind === 'dialogue' ? null : ex.item.id
+}

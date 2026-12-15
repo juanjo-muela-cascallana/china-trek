@@ -1,0 +1,230 @@
+## 07 | Restaurant basics | 🥢 | Shanghai | Get a table, order by pointing and pay the bill.
+w | 餐厅 | cāntīng | restaurant | meal hall |
+w | 服务员 | fúwùyuán | waiter / waitress | service person | Call out 服务员! or 你好! to get attention – it's normal, not rude.
+p | 几位? | jǐ wèi? | how many people? | how-many (polite mw) | The host asks this at the door.
+p | 我们八位 | wǒmen bā wèi | eight of us | we eight (polite mw) |
+p | 有位子吗? | yǒu wèizi ma? | do you have a table? | have seat (q) |
+w | 菜单 | càidān | menu | dish list |
+p | 有英文菜单吗? | yǒu Yīngwén càidān ma? | do you have an English menu? | have English menu (q) |
+p | 扫码点餐 | sǎo mǎ diǎn cān | scan the QR code to order | scan code order meal | Many restaurants have a QR code on the table – scan with Alipay or WeChat.
+p | 点菜 | diǎn cài | to order food | point dish |
+p | 我们要点菜 | wǒmen yào diǎn cài | we'd like to order | we want order dish |
+p | 这个,这个,还有这个 | zhège, zhège, hái yǒu zhège | this, this, and this | this, this, also have this | Point at pictures. Works every time.
+p | 有什么推荐? | yǒu shénme tuījiàn? | what do you recommend? | have what recommend |
+p | 招牌菜是什么? | zhāopáicài shì shénme? | what's the signature dish? | signboard dish is what |
+p | 一样的 | yíyàng de | the same | one kind |
+p | 不要太多 | bú yào tài duō | not too much | not want too much | Chinese portions are for sharing – don't over-order.
+w | 米饭 | mǐfàn | (cooked) rice | rice meal |
+w | 面条 | miàntiáo | noodles | |
+w | 饺子 | jiǎozi | dumplings | | Beijing classic. Shanghai's version: 小笼包 xiǎolóngbāo.
+w | 小笼包 | xiǎolóngbāo | soup dumplings | small basket bun | Bite a small hole and sip the soup first – it's hot!
+w | 北京烤鸭 | Běijīng kǎoyā | Peking duck | Beijing roast duck |
+w | 筷子 | kuàizi | chopsticks | | Never stick them upright in rice – it looks like incense at a funeral.
+w | 勺子 | sháozi | spoon | |
+w | 碗 | wǎn | bowl | |
+p | 再来一个 | zài lái yí gè | one more (of this) | again come one | Also how you ask for another beer.
+w | 水 | shuǐ | water | |
+p | 一杯热水 | yì bēi rè shuǐ | a cup of hot water | one cup hot water | Restaurants often serve hot water by default.
+p | 冰的 | bīng de | cold / iced | ice (one) | Ask for 冰的 if you want a cold drink.
+p | 好吃! | hǎochī! | delicious! | good eat |
+p | 买单 | mǎidān | the bill, please | buy bill |
+p | 结账 | jiézhàng | pay the bill | settle account | Another way to ask for the bill.
+p | 可以打包吗? | kěyǐ dǎbāo ma? | can I get it to go? | can pack (q) |
+p | 不用找了 | bú yòng zhǎo le | keep the change | no need find (change) | Tipping isn't expected in China.
+@ Ordering dinner
+A | 几位? | jǐ wèi? | How many people?
+Y | 四位。有英文菜单吗? | sì wèi. yǒu Yīngwén càidān ma? | Four. Do you have an English menu?
+A | 没有,扫码点餐。 | méiyǒu, sǎo mǎ diǎn cān. | No, scan the code to order.
+Y | 好的。有什么推荐? | hǎo de. yǒu shénme tuījiàn? | OK. What do you recommend?
+A | 我们的小笼包很好吃。 | wǒmen de xiǎolóngbāo hěn hǎochī. | Our soup dumplings are very good.
+Y | 好,来两笼。 | hǎo, lái liǎng lóng. | OK, two baskets.
+
+## 08 | Sichuan food & hotpot | 🌶️ | Shanghai | Survive (and enjoy) the spice in Chengdu and Chongqing.
+w | 火锅 | huǒguō | hotpot | fire pot | Chongqing hotpot uses beef tallow and is very spicy.
+w | 鸳鸯锅 | yuānyāng guō | half-spicy, half-plain pot | mandarin-duck pot | The safe choice for a mixed group!
+w | 清汤 | qīngtāng | clear (non-spicy) broth | clear soup |
+w | 红汤 | hóngtāng | spicy red broth | red soup |
+w | 辣 | là | spicy | |
+w | 麻 | má | numbing (Sichuan pepper) | | 麻辣 málà = numbing and spicy, the taste of Sichuan.
+w | 麻辣 | málà | numbing and spicy | numb spicy |
+p | 不辣 | bú là | not spicy | |
+p | 微辣 | wēi là | mildly spicy | slight spicy | Warning: Sichuan "mild" is still hot.
+p | 中辣 | zhōng là | medium spicy | |
+p | 特辣 | tè là | extra spicy | special spicy |
+p | 少放辣 | shǎo fàng là | less chili, please | little put spicy |
+p | 太辣了! | tài là le! | too spicy! | too spicy (done) |
+w | 花椒 | huājiāo | Sichuan peppercorn | flower pepper |
+w | 蘸料 | zhànliào | dipping sauce | dip material | Make your own at the sauce bar. Locals use sesame oil + garlic.
+w | 香油 | xiāngyóu | sesame oil | fragrant oil | Coats the food and cools the spice.
+w | 牛肉 | niúròu | beef | cow meat |
+w | 毛肚 | máodǔ | beef tripe | | Hotpot star: dip for ~15 seconds ("七上八下" – up seven times, down eight).
+w | 鸭肠 | yācháng | duck intestine | duck intestine | Also a hotpot classic, cooks in seconds.
+w | 豆腐 | dòufu | tofu | |
+w | 土豆 | tǔdòu | potato | earth bean |
+w | 蘑菇 | mógu | mushroom | |
+w | 宫保鸡丁 | gōngbǎo jīdīng | kung pao chicken | palace-guard chicken cubes |
+w | 麻婆豆腐 | mápó dòufu | mapo tofu | pockmarked-granny tofu |
+w | 担担面 | dàndàn miàn | dan dan noodles | carrying-pole noodles |
+w | 回锅肉 | huíguōròu | twice-cooked pork | return pot meat |
+w | 串串 | chuànchuan | skewer hotpot | skewers | Chengdu style: you pay per skewer stick.
+w | 兔头 | tùtóu | rabbit head | | A brave Chengdu snack.
+p | 巴适 | bāshì | great / comfy (Sichuanese) | | Sichuan dialect. Say 巴适得很! bāshì de hěn – "so good!" – and watch locals smile.
+p | 要得 | yàodé | OK! / sounds good (Sichuanese) | | Sichuan dialect for "OK".
+p | 再加一份毛肚 | zài jiā yí fèn máodǔ | one more plate of tripe | again add one portion tripe |
+@ Hotpot in Chongqing
+A | 要什么锅底? | yào shénme guōdǐ? | Which broth?
+Y | 鸳鸯锅。 | yuānyāng guō. | Half and half.
+A | 红汤要几辣? | hóngtāng yào jǐ là? | How spicy for the red broth?
+Y | 微辣,谢谢。 | wēi là, xièxie. | Mild, thanks.
+A | 好。要点什么菜? | hǎo. yào diǎn shénme cài? | OK. What would you like to order?
+Y | 毛肚、牛肉、土豆,还有豆腐。 | máodǔ, niúròu, tǔdòu, hái yǒu dòufu. | Tripe, beef, potato and tofu.
+
+## 09 | Diet & allergies | 🥜 | Shanghai | Explain what you can't eat – clearly and safely.
+p | 我过敏 | wǒ guòmǐn | I'm allergic | I allergic |
+p | 我对花生过敏 | wǒ duì huāshēng guòmǐn | I'm allergic to peanuts | I to peanut allergic | Peanuts are common in Sichuan dishes (kung pao!). Also show it written.
+w | 花生 | huāshēng | peanut | flower born |
+w | 海鲜 | hǎixiān | seafood | sea fresh |
+p | 我对海鲜过敏 | wǒ duì hǎixiān guòmǐn | I'm allergic to seafood | |
+w | 虾 | xiā | shrimp | |
+w | 鸡蛋 | jīdàn | egg | chicken egg |
+w | 牛奶 | niúnǎi | milk | cow milk |
+w | 坚果 | jiānguǒ | nuts | hard fruit |
+p | 我吃素 | wǒ chī sù | I'm vegetarian | I eat plain |
+w | 素菜 | sùcài | vegetable dish | plain dish |
+p | 不要肉 | bú yào ròu | no meat | not want meat | Chinese "vegetarian" dishes may still use meat broth or lard – be explicit.
+w | 肉 | ròu | meat | | On its own, 肉 often means pork.
+w | 猪肉 | zhūròu | pork | pig meat |
+w | 鸡肉 | jīròu | chicken | chicken meat |
+w | 羊肉 | yángròu | lamb | sheep meat |
+w | 鱼 | yú | fish | |
+p | 我不吃猪肉 | wǒ bù chī zhūròu | I don't eat pork | I not eat pork |
+p | 不要香菜 | bú yào xiāngcài | no cilantro | not want fragrant-vegetable | 香菜 is everywhere. Say it early if you hate it.
+w | 香菜 | xiāngcài | cilantro / coriander | fragrant vegetable |
+p | 不要味精 | bú yào wèijīng | no MSG | not want MSG |
+p | 不要放糖 | bú yào fàng táng | no sugar | not want put sugar |
+p | 少油 | shǎo yóu | less oil | little oil |
+p | 这个里面有……吗? | zhège lǐmiàn yǒu … ma? | does this have … in it? | this inside have … (q) |
+p | 这个有花生吗? | zhège yǒu huāshēng ma? | does this have peanuts? | this have peanut (q) |
+p | 我不能吃…… | wǒ bù néng chī … | I can't eat … | I not able eat |
+w | 清真 | qīngzhēn | halal | pure true | Look for 清真 signs: Muslim restaurants, great beef and lamb noodles.
+w | 无麸质 | wú fūzhì | gluten-free | without gluten | Gluten-free is hard in China: soy sauce has wheat.
+p | 很严重 | hěn yánzhòng | it's very serious | very serious | Add this so staff take the allergy seriously.
+@ Explaining an allergy
+Y | 你好,我对花生过敏,很严重。 | nǐ hǎo, wǒ duì huāshēng guòmǐn, hěn yánzhòng. | Hi, I'm allergic to peanuts, it's very serious.
+A | 好的。你要什么? | hǎo de. nǐ yào shénme? | OK. What would you like?
+Y | 这个有花生吗? | zhège yǒu huāshēng ma? | Does this have peanuts?
+A | 有。这个没有。 | yǒu. zhège méiyǒu. | Yes. This one doesn't.
+Y | 那我要这个。不要香菜,谢谢。 | nà wǒ yào zhège. bú yào xiāngcài, xièxie. | Then I'll have this. No cilantro, thanks.
+
+## 10 | Paying with Alipay & WeChat | 📱 | Shanghai | Pay with your phone like a local.
+w | 支付宝 | Zhīfùbǎo | Alipay | pay treasure | Link your Visa/Mastercard before the trip; SMS checks can fail abroad.
+w | 微信 | Wēixìn | WeChat | micro message |
+w | 微信支付 | Wēixìn zhīfù | WeChat Pay | |
+w | 现金 | xiànjīn | cash | present gold | Cash is legal but many small vendors have no change.
+w | 信用卡 | xìnyòngkǎ | credit card | trust use card |
+p | 可以用支付宝吗? | kěyǐ yòng Zhīfùbǎo ma? | can I use Alipay? | can use Alipay (q) |
+p | 可以刷卡吗? | kěyǐ shuā kǎ ma? | can I pay by card? | can swipe card (q) |
+p | 我扫你 | wǒ sǎo nǐ | I'll scan your code | I scan you | You scan the shop's QR code, then type the amount.
+p | 你扫我 | nǐ sǎo wǒ | you scan my code | you scan me | Open Alipay → "Pay" to show your code.
+w | 二维码 | èrwéimǎ | QR code | two dimension code |
+w | 付款码 | fùkuǎn mǎ | payment code | pay money code |
+w | 收款码 | shōukuǎn mǎ | receive-money code (shop's code) | |
+p | 付好了 | fù hǎo le | I've paid | pay done |
+p | 你收到了吗? | nǐ shōu dào le ma? | did you receive it? | you receive arrive (q) |
+p | 付款失败 | fùkuǎn shībài | payment failed | pay fail |
+p | 没有网 | méiyǒu wǎng | there's no internet | no net |
+w | 网 | wǎng | internet / net | |
+w | 手机 | shǒujī | mobile phone | hand machine |
+w | 没电了 | méi diàn le | (phone) battery is dead | no electricity (done) | Buy a power bank – or rent one: 充电宝 chōngdiànbǎo.
+w | 充电宝 | chōngdiànbǎo | power bank | charge treasure | Shared power banks are in every restaurant – rent with Alipay.
+p | 可以找零吗? | kěyǐ zhǎo líng ma? | can you give change? | can find small (q) |
+p | 能开发票吗? | néng kāi fāpiào ma? | can you issue a receipt? | can open invoice (q) |
+w | 发票 | fāpiào | official receipt / invoice | |
+w | 退款 | tuìkuǎn | refund | return money |
+p | AA吧 | AA ba | let's split the bill | AA (suggestion) | Chinese say "AA" for splitting. Usually one person pays and the others transfer.
+p | 我请客 | wǒ qǐngkè | my treat | I invite guest | Expect a polite "fight" for the bill.
+p | 我来付 | wǒ lái fù | I'll pay | I come pay |
+p | 转账给你 | zhuǎnzhàng gěi nǐ | I'll transfer it to you | transfer to you |
+@ At a tea shop
+A | 一共三十八。 | yígòng sānshíbā. | 38 in total.
+Y | 我扫你吧。 | wǒ sǎo nǐ ba. | I'll scan your code.
+A | 好,二维码在这儿。 | hǎo, èrwéimǎ zài zhèr. | OK, the QR code is here.
+Y | 付好了。你收到了吗? | fù hǎo le. nǐ shōu dào le ma? | Paid. Did you get it?
+A | 收到了,谢谢! | shōu dào le, xièxie! | Got it, thanks!
+
+## 11 | Shopping & bargaining | 🛍️ | Chongqing | Shop, try things on and haggle with a smile.
+p | 太贵了! | tài guì le! | too expensive! | too expensive (done) | Say it with a smile and a sigh.
+w | 贵 | guì | expensive | |
+w | 便宜 | piányi | cheap | | Note: 便 is pián here, not biàn.
+p | 便宜一点吧 | piányi yìdiǎn ba | make it a bit cheaper | cheap a-bit (suggestion) |
+p | 能便宜点吗? | néng piányi diǎn ma? | can you make it cheaper? | can cheap a-bit (q) |
+p | 打折吗? | dǎzhé ma? | is there a discount? | hit fold (q) | 八折 bā zhé = 80% of the price, i.e. 20% off.
+w | 打折 | dǎzhé | discount | |
+p | 最低多少? | zuì dī duōshao? | what's your lowest price? | most low how-much |
+p | 一百块,可以吗? | yìbǎi kuài, kěyǐ ma? | 100 yuan, OK? | |
+p | 我再看看 | wǒ zài kànkan | I'll keep looking | I again look-look | The polite walk-away. Often triggers a better price.
+p | 我只是看看 | wǒ zhǐshì kànkan | I'm just looking | I only look-look |
+p | 可以试试吗? | kěyǐ shìshi ma? | can I try it on? | can try-try (q) |
+p | 有大一点的吗? | yǒu dà yìdiǎn de ma? | do you have a bigger one? | have big a-bit one (q) |
+p | 有小一点的吗? | yǒu xiǎo yìdiǎn de ma? | do you have a smaller one? | |
+w | 大 | dà | big | |
+w | 小 | xiǎo | small | |
+w | 颜色 | yánsè | color | |
+p | 有别的颜色吗? | yǒu bié de yánsè ma? | do you have other colors? | have other color (q) |
+w | 衣服 | yīfu | clothes | |
+w | 礼物 | lǐwù | gift | |
+w | 纪念品 | jìniànpǐn | souvenir | memorial item |
+w | 茶叶 | cháyè | tea leaves | tea leaf |
+w | 丝绸 | sīchóu | silk | |
+w | 超市 | chāoshì | supermarket | super market |
+w | 便利店 | biànlìdiàn | convenience store | convenient shop | Here 便 is biàn – compare 便宜 piányi.
+w | 商场 | shāngchǎng | shopping mall | |
+p | 我买这个 | wǒ mǎi zhège | I'll buy this | I buy this |
+p | 我不买 | wǒ bù mǎi | I won't buy it | I not buy |
+p | 要袋子吗? | yào dàizi ma? | do you need a bag? | want bag (q) | Bags cost a little. Say 不要 if you don't need one.
+w | 买 / 卖 | mǎi / mài | buy / sell | | Same syllable, different tone: 3rd = buy, 4th = sell.
+@ Bargaining at a market
+Y | 这个多少钱? | zhège duōshao qián? | How much is this?
+A | 两百块。 | liǎng bǎi kuài. | 200 yuan.
+Y | 太贵了!一百块,可以吗? | tài guì le! yìbǎi kuài, kěyǐ ma? | Too expensive! 100 OK?
+A | 不行,一百五。 | bù xíng, yìbǎi wǔ. | No way, 150.
+Y | 我再看看。 | wǒ zài kànkan. | I'll keep looking.
+A | 好好好,一百二! | hǎo hǎo hǎo, yìbǎi èr! | OK OK, 120!
+
+## 12 | Time & dates | 🕒 | Chongqing | Ask the time, make plans and read dates.
+w | 现在 | xiànzài | now | |
+p | 现在几点? | xiànzài jǐ diǎn? | what time is it now? | now how-many o'clock |
+w | 点 | diǎn | o'clock | point |
+p | 三点 | sān diǎn | three o'clock | |
+p | 三点半 | sān diǎn bàn | half past three | three o'clock half |
+w | 分钟 | fēnzhōng | minute | |
+p | 十分钟 | shí fēnzhōng | ten minutes | |
+w | 小时 | xiǎoshí | hour | small time |
+w | 今天 | jīntiān | today | |
+w | 明天 | míngtiān | tomorrow | |
+w | 昨天 | zuótiān | yesterday | |
+w | 早上 | zǎoshang | morning | |
+w | 中午 | zhōngwǔ | noon | |
+w | 下午 | xiàwǔ | afternoon | |
+w | 晚上 | wǎnshang | evening / night | |
+w | 星期 | xīngqī | week | star period |
+w | 星期一 | xīngqī yī | Monday | week one | Days are numbered: 星期二 Tuesday ... 星期六 Saturday.
+w | 星期天 | xīngqī tiān | Sunday | week day | Also 星期日 xīngqī rì.
+w | 周末 | zhōumò | weekend | week end |
+w | 月 | yuè | month | moon | 三月 sān yuè = March (month 3).
+w | 号 | hào | day of the month | number | 三月二十号 = 20 March – our arrival day!
+p | 三月二十号 | sān yuè èrshí hào | March 20th | three month twenty number |
+p | 几点开门? | jǐ diǎn kāi mén? | what time do you open? | what hour open door |
+p | 几点关门? | jǐ diǎn guān mén? | what time do you close? | what hour close door |
+p | 要多长时间? | yào duō cháng shíjiān? | how long does it take? | need how long time |
+p | 我们几点见? | wǒmen jǐ diǎn jiàn? | what time shall we meet? | we what hour see |
+p | 我迟到了 | wǒ chídào le | I'm late | I late-arrive (done) |
+p | 马上 | mǎshàng | right away | on horse | Note: 马上 can mean anything from 1 to 30 minutes.
+p | 来不及了 | lái bu jí le | we won't make it in time | come not reach (done) |
+p | 七点在大堂见 | qī diǎn zài dàtáng jiàn | see you in the lobby at seven | seven o'clock at lobby see |
+@ Making a plan
+Y | 明天我们几点见? | míngtiān wǒmen jǐ diǎn jiàn? | What time do we meet tomorrow?
+A | 早上八点半,在大堂。 | zǎoshang bā diǎn bàn, zài dàtáng. | 8:30 a.m., in the lobby.
+Y | 博物馆几点开门? | bówùguǎn jǐ diǎn kāi mén? | What time does the museum open?
+A | 九点。坐地铁要二十分钟。 | jiǔ diǎn. zuò dìtiě yào èrshí fēnzhōng. | Nine. The metro takes 20 minutes.
+Y | 好,不要迟到! | hǎo, bú yào chídào! | OK, don't be late!

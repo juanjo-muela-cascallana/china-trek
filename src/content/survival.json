@@ -1,0 +1,21 @@
+{
+  "sections": [
+    { "id": "essentials", "title": "Essentials", "emoji": "⭐", "hanzi": ["你好", "谢谢", "不好意思", "对不起", "没关系", "我听不懂", "我不会说中文", "请说慢一点", "请再说一遍", "多少钱?", "我要这个", "我不要", "厕所在哪儿?", "没问题", "等一下"] },
+    { "id": "taxi", "title": "Taxi & DiDi", "emoji": "🚕", "hanzi": ["去这里", "在这里停", "我叫了滴滴", "你是我的滴滴吗?", "车牌号是多少?", "我的手机尾号是……", "快到了吗?", "开后备箱", "去机场", "去火车站"] },
+    { "id": "train", "title": "Metro & train", "emoji": "🚄", "hanzi": ["地铁站在哪儿?", "在哪儿换乘?", "检票口", "几号车厢?", "这是我的座位", "这趟车去上海吗?", "下一站是哪儿?", "晚点了"] },
+    { "id": "hotel", "title": "Hotel", "emoji": "🏨", "hanzi": ["我要办入住", "我有预订", "这是我的护照", "WiFi密码是多少?", "几点退房?", "可以寄存行李吗?", "空调坏了", "没有热水", "我的房卡不能用"] },
+    { "id": "food", "title": "Food & drink", "emoji": "🥢", "hanzi": ["有英文菜单吗?", "有什么推荐?", "我们要点菜", "这个,这个,还有这个", "不辣", "微辣", "鸳鸯锅", "不要香菜", "我对花生过敏", "我吃素", "不要肉", "一杯热水", "冰啤酒", "买单", "可以打包吗?", "好吃!", "干杯!"] },
+    { "id": "pay", "title": "Paying & shopping", "emoji": "📱", "hanzi": ["可以用支付宝吗?", "可以刷卡吗?", "我扫你", "你扫我", "付好了", "付款失败", "太贵了!", "便宜一点吧", "我再看看", "我只是看看"] },
+    { "id": "sos", "title": "Help & health", "emoji": "🆘", "hanzi": ["救命!", "打120", "打110", "你能帮我吗?", "我不舒服", "我需要看医生", "我这里疼", "我迷路了", "我的护照丢了", "我的手机丢了", "叫救护车!"] }
+  ],
+  "cards": [
+    { "id": "card-address", "hanzi": "师傅,请带我去这个地址:", "english": "Driver, please take me to this address:", "custom": "address" },
+    { "id": "card-peanut", "hanzi": "我对花生过敏,很严重。请不要放花生。", "english": "I'm seriously allergic to peanuts. Please don't add any peanuts." },
+    { "id": "card-seafood", "hanzi": "我对海鲜过敏,很严重。请不要放海鲜。", "english": "I'm seriously allergic to seafood. Please don't add any seafood." },
+    { "id": "card-veggie", "hanzi": "我吃素。不要肉、鱼和海鲜,也不要肉汤。", "english": "I'm vegetarian. No meat, fish or seafood, and no meat broth." },
+    { "id": "card-nospicy", "hanzi": "请不要放辣椒,一点都不要。", "english": "Please don't add chili, not even a little." },
+    { "id": "card-translate", "hanzi": "我不会说中文。可以用翻译软件吗?", "english": "I don't speak Chinese. Can we use a translation app?" },
+    { "id": "card-taxi", "hanzi": "请帮我叫一辆出租车。", "english": "Please call a taxi for me." },
+    { "id": "card-hospital", "hanzi": "请带我去最近的医院。", "english": "Please take me to the nearest hospital." }
+  ]
+}

@@ -1,0 +1,241 @@
+# Format
+# ## NN | Unit title | emoji | leg-city | one-line goal
+# type | hanzi | pinyin (tone marks, words separated by spaces) | english | literal (optional) | tip (optional)
+# type: w = word, p = phrase, s = sign/character to recognise
+# @ Dialogue title
+# A | hanzi | pinyin | english        (other person)
+# Y | hanzi | pinyin | english        (you)
+
+## 01 | Greetings & politeness | 👋 | Beijing | Say hello, thank you and sorry like a polite guest.
+p | 你好 | nǐ hǎo | hello | you good | Two 3rd tones in a row: the first one rises, so it sounds like "ní hǎo".
+p | 您好 | nín hǎo | hello (polite) | you(polite) good | Use 您 nín with older people, hotel staff and hosts.
+p | 大家好 | dàjiā hǎo | hello everyone | everyone good | Great opener for a group or a toast.
+p | 谢谢 | xièxie | thank you | | The second 谢 is short and light (neutral tone).
+p | 谢谢你 | xièxie nǐ | thank you (to you) | thank-thank you |
+p | 非常感谢 | fēicháng gǎnxiè | thank you very much | extremely grateful |
+p | 不客气 | bú kèqi | you're welcome | don't be a guest | 不 bù becomes bú before a 4th tone.
+p | 没事 | méi shì | no problem / it's fine | no matter | Very common reply to "sorry" or "thanks".
+p | 对不起 | duìbuqǐ | sorry | | For real apologies. For small things use 不好意思.
+p | 不好意思 | bù hǎoyìsi | excuse me / sorry (light) | not good meaning | Use it to get attention, squeeze past or say a small sorry.
+p | 没关系 | méi guānxi | it doesn't matter | no relation | The classic answer to 对不起.
+p | 再见 | zàijiàn | goodbye | again see |
+p | 拜拜 | báibái | bye-bye | | Borrowed from English; very common with young people.
+p | 早上好 | zǎoshang hǎo | good morning | morning good |
+p | 晚上好 | wǎnshang hǎo | good evening | evening good |
+p | 晚安 | wǎn'ān | good night | night peace | Only when someone goes to sleep.
+p | 我叫…… | wǒ jiào … | my name is … | I am called |
+p | 你叫什么名字? | nǐ jiào shénme míngzi? | what's your name? | you called what name |
+p | 很高兴认识你 | hěn gāoxìng rènshi nǐ | nice to meet you | very happy know you |
+p | 我是美国人 | wǒ shì Měiguó rén | I'm American | I am America person | Swap 美国 for your country: 西班牙 Xībānyá Spain, 印度 Yìndù India, 英国 Yīngguó UK.
+p | 我们是学生 | wǒmen shì xuésheng | we are students | we are students |
+p | 我们从加州来 | wǒmen cóng Jiāzhōu lái | we come from California | we from California come |
+w | 我 | wǒ | I / me | |
+w | 你 | nǐ | you | |
+w | 我们 | wǒmen | we / us | |
+w | 他 / 她 | tā / tā | he / she | | Same sound for he and she. Easy!
+w | 朋友 | péngyou | friend | |
+w | 老师 | lǎoshī | teacher | | Also a polite way to address any expert.
+w | 先生 | xiānsheng | Mr. / sir | |
+w | 女士 | nǚshì | Ms. / madam | |
+p | 请 | qǐng | please | | Put it at the start: 请坐 qǐng zuò "please sit".
+p | 您贵姓? | nín guì xìng? | may I ask your surname? (polite) | you precious surname |
+@ Meeting your host
+A | 你好!欢迎! | nǐ hǎo! huānyíng! | Hello! Welcome!
+Y | 您好!很高兴认识您。 | nín hǎo! hěn gāoxìng rènshi nín. | Hello! Nice to meet you.
+A | 你叫什么名字? | nǐ jiào shénme míngzi? | What's your name?
+Y | 我叫Juanjo。我们是伯克利的学生。 | wǒ jiào Juanjo. wǒmen shì Bókèlì de xuésheng. | I'm Juanjo. We're Berkeley students.
+A | 太好了! | tài hǎo le! | Great!
+Y | 谢谢! | xièxie! | Thank you!
+
+## 02 | Numbers & money | 💴 | Beijing | Count, understand prices and talk about yuan.
+w | 一 | yī | one | | 一 changes tone: yí before 4th tone, yì before 1st/2nd/3rd.
+w | 二 | èr | two | | Use 二 èr for counting digits; 两 liǎng before measure words.
+w | 三 | sān | three | |
+w | 四 | sì | four | | Sounds like 死 sǐ "death" – some buildings skip floor 4.
+w | 五 | wǔ | five | |
+w | 六 | liù | six | | 6 and 8 are lucky numbers.
+w | 七 | qī | seven | |
+w | 八 | bā | eight | | 8 sounds like 发 fā "get rich".
+w | 九 | jiǔ | nine | |
+w | 十 | shí | ten | |
+w | 十一 | shíyī | eleven | ten one |
+w | 二十 | èrshí | twenty | two ten |
+w | 九十九 | jiǔshíjiǔ | ninety-nine | nine ten nine |
+w | 一百 | yìbǎi | one hundred | |
+w | 一千 | yìqiān | one thousand | |
+w | 一万 | yíwàn | ten thousand | | Chinese counts in 万 (10,000): 两万 = 20,000.
+w | 零 | líng | zero | |
+w | 两 | liǎng | two (of something) | | 两个 liǎng gè = two (items).
+w | 块 | kuài | yuan (spoken) | piece | Everyday word for yuan: 五十块 = 50 yuan.
+w | 元 | yuán | yuan (written) | | You see 元 or ¥ on price tags.
+w | 毛 | máo | 0.1 yuan (spoken) | | 三块五 = 3.5 yuan (the 毛 is often dropped).
+w | 人民币 | rénmínbì | RMB (Chinese currency) | people's currency |
+p | 多少钱? | duōshao qián? | how much is it? | how-many money | The most useful question of the trip.
+p | 一共多少钱? | yígòng duōshao qián? | how much in total? | altogether how-much money |
+w | 钱 | qián | money | |
+w | 几 | jǐ | how many (small number) | | 几个? = how many (pieces)?
+w | 个 | gè | (general measure word) | | Put it between a number and a noun: 三个人 three people.
+p | 三个人 | sān gè rén | three people | three (mw) person | Useful for restaurants: 我们三个人.
+p | 我们十个人 | wǒmen shí gè rén | there are ten of us | we ten (mw) person |
+w | 第一 | dì yī | first / number one | |
+p | 一半 | yíbàn | half | |
+@ How much is this?
+Y | 这个多少钱? | zhège duōshao qián? | How much is this?
+A | 八十五块。 | bāshíwǔ kuài. | 85 yuan.
+Y | 两个多少钱? | liǎng gè duōshao qián? | How much for two?
+A | 一百六。 | yìbǎi liù. | 160.
+Y | 好的,谢谢。 | hǎo de, xièxie. | OK, thanks.
+
+## 03 | Yes, no & I want | 🙋 | Beijing | Say what you want and don't want – the core of survival Chinese.
+p | 是 | shì | yes / to be | is |
+p | 不是 | bú shì | no / it isn't | not is |
+p | 对 | duì | right / correct | | Most natural "yes" in conversation: 对对对!
+p | 不对 | bú duì | wrong / not right | |
+p | 好 | hǎo | good / OK | |
+p | 好的 | hǎo de | OK / sure | |
+p | 可以 | kěyǐ | OK / can / allowed | | 可以吗? = Is it OK?
+p | 可以吗? | kěyǐ ma? | is that OK? | can (question) |
+p | 不可以 | bù kěyǐ | not allowed | |
+p | 有 | yǒu | have / there is | |
+p | 没有 | méiyǒu | don't have / there isn't | | Shop staff say this a lot: "we don't have it".
+p | 有……吗? | yǒu … ma? | do you have …? | have … (question) | 有WiFi吗? Do you have WiFi?
+p | 我要这个 | wǒ yào zhège | I want this one | I want this | Point and say it – works in any shop or restaurant.
+p | 我不要 | wǒ bú yào | I don't want (it) | I not want | Also polite enough to refuse street sellers.
+p | 我要那个 | wǒ yào nàge | I want that one | I want that |
+p | 这个 | zhège | this (one) | this (mw) |
+p | 那个 | nàge | that (one) | that (mw) |
+p | 我想…… | wǒ xiǎng … | I would like to … | I think | Softer than 要: 我想去 I'd like to go.
+p | 我想去…… | wǒ xiǎng qù … | I'd like to go to … | I think go |
+p | 我不知道 | wǒ bù zhīdào | I don't know | I not know |
+p | 我明白了 | wǒ míngbai le | I understand / got it | I understand (done) |
+p | 我听不懂 | wǒ tīng bu dǒng | I don't understand (what I hear) | I listen not understand | Say it with a smile – people will switch to gestures or the translate app.
+p | 我不会说中文 | wǒ bú huì shuō Zhōngwén | I can't speak Chinese | I not able speak Chinese |
+p | 我会说一点儿中文 | wǒ huì shuō yìdiǎnr Zhōngwén | I speak a little Chinese | I can speak a-little Chinese | 一点儿 with the Beijing "r" (erhua). In the south people say 一点 yìdiǎn.
+p | 请说慢一点 | qǐng shuō màn yìdiǎn | please speak more slowly | please speak slow a-bit |
+p | 请再说一遍 | qǐng zài shuō yí biàn | please say it again | please again say one time |
+p | 你会说英文吗? | nǐ huì shuō Yīngwén ma? | do you speak English? | you can speak English (q) |
+p | 什么? | shénme? | what? | |
+p | 等一下 | děng yíxià | wait a moment | wait one-bit |
+p | 没问题 | méi wèntí | no problem | no question |
+p | 太好了! | tài hǎo le! | great! | too good |
+@ At a small shop
+A | 你要什么? | nǐ yào shénme? | What do you want?
+Y | 我要这个。有大的吗? | wǒ yào zhège. yǒu dà de ma? | I want this. Do you have a big one?
+A | 没有。只有小的。 | méiyǒu. zhǐ yǒu xiǎo de. | No. Only small ones.
+Y | 好的,可以。 | hǎo de, kěyǐ. | OK, that's fine.
+
+## 04 | Taxi & DiDi | 🚕 | Beijing | Get a ride and tell the driver where to go.
+w | 出租车 | chūzūchē | taxi | rent-out car |
+w | 滴滴 | Dīdī | DiDi (ride app) | | The DiDi international app or the DiDi mini-program inside Alipay/WeChat both work.
+w | 司机 | sījī | driver | | Address the driver as 师傅 shīfu.
+w | 师傅 | shīfu | master (polite address for a driver) | master | 师傅,你好! is how you greet a driver.
+p | 我叫了滴滴 | wǒ jiào le Dīdī | I booked a DiDi | I called DiDi |
+p | 你是我的滴滴吗? | nǐ shì wǒ de Dīdī ma? | are you my DiDi? | you are my DiDi (q) |
+p | 车牌号是多少? | chēpái hào shì duōshao? | what's the license plate? | plate number is how-many | Always check the plate before you get in.
+p | 我的手机尾号是…… | wǒ de shǒujī wěihào shì … | the last digits of my phone are … | my phone tail-number is | DiDi drivers often ask for the last 4 digits.
+p | 去这里 | qù zhèli | go here | go here | Show the address on your phone at the same time.
+p | 我要去…… | wǒ yào qù … | I want to go to … | I want go |
+p | 去机场 | qù jīchǎng | to the airport | go airport |
+p | 去火车站 | qù huǒchēzhàn | to the train station | go train station |
+p | 去酒店 | qù jiǔdiàn | to the hotel | go hotel |
+w | 北京 | Běijīng | Beijing | north capital |
+w | 上海 | Shànghǎi | Shanghai | on sea |
+w | 重庆 | Chóngqìng | Chongqing | double celebration | Note: 重 is chóng here, not zhòng.
+w | 成都 | Chéngdū | Chengdu | |
+w | 张家界 | Zhāngjiājiè | Zhangjiajie | Zhang family boundary |
+p | 在这里停 | zài zhèli tíng | stop here | at here stop |
+p | 请在这儿停车 | qǐng zài zhèr tíng chē | please stop here | please at here stop car | 这儿 zhèr is the Beijing way; 这里 zhèli everywhere.
+p | 往前开 | wǎng qián kāi | drive straight ahead | towards front drive |
+p | 左转 | zuǒ zhuǎn | turn left | left turn |
+p | 右转 | yòu zhuǎn | turn right | right turn |
+p | 掉头 | diào tóu | make a U-turn | turn head |
+p | 快到了吗? | kuài dào le ma? | are we almost there? | soon arrive (q) |
+p | 到了 | dào le | we've arrived | arrive (done) |
+p | 开后备箱 | kāi hòubèixiāng | open the trunk | open trunk |
+p | 可以开空调吗? | kěyǐ kāi kōngtiáo ma? | can you turn on the AC? | can open AC (q) |
+p | 打表吗? | dǎ biǎo ma? | do you use the meter? | hit meter (q) | Street taxis must use the meter.
+p | 给我发票 | gěi wǒ fāpiào | give me a receipt | give me invoice |
+p | 我们五个人,坐得下吗? | wǒmen wǔ gè rén, zuò de xià ma? | there are five of us, do we fit? | we five people, sit can down (q) |
+@ Getting in a DiDi
+A | 尾号多少? | wěihào duōshao? | What are your last digits?
+Y | 三八六二。 | sān bā liù èr. | 3862.
+A | 好,去哪儿? | hǎo, qù nǎr? | OK, where to?
+Y | 去这个酒店。 | qù zhège jiǔdiàn. | To this hotel.
+A | 好的。 | hǎo de. | OK.
+Y | 师傅,在这里停,谢谢! | shīfu, zài zhèli tíng, xièxie! | Driver, stop here, thanks!
+
+## 05 | Metro & high-speed rail | 🚄 | Beijing | Ride the metro and catch the bullet train with your passport.
+w | 地铁 | dìtiě | subway / metro | ground iron |
+w | 地铁站 | dìtiě zhàn | metro station | |
+w | 高铁 | gāotiě | high-speed train | high iron | Book on the 12306 app (English version). Your passport is your ticket.
+w | 火车 | huǒchē | train | fire car |
+w | 火车站 | huǒchēzhàn | train station | |
+w | 北京南站 | Běijīng Nán Zhàn | Beijing South Station | | Big cities have several stations: always check 东 east, 南 south, 西 west, 北 north.
+w | 车票 | chēpiào | ticket (train/bus) | car ticket |
+w | 护照 | hùzhào | passport | protect permit | Carry it every day: trains, hotels and some sights need it.
+w | 几号线 | jǐ hào xiàn | which line (metro) | how-many number line |
+p | 二号线 | èr hào xiàn | Line 2 | two number line |
+p | 在哪儿换乘? | zài nǎr huànchéng? | where do I transfer? | at where change-ride |
+w | 换乘 | huànchéng | transfer | change ride |
+w | 出口 | chūkǒu | exit | out mouth |
+w | 入口 | rùkǒu | entrance | in mouth |
+w | 进站 | jìn zhàn | enter the station | |
+w | 出站 | chū zhàn | exit the station | |
+w | 检票口 | jiǎnpiàokǒu | ticket gate | check ticket mouth | Your gate number is on the ticket info – e.g. A12.
+w | 候车室 | hòuchēshì | waiting room | wait car room |
+w | 车厢 | chēxiāng | train car / carriage | |
+p | 几号车厢? | jǐ hào chēxiāng? | which car number? | how-many number carriage |
+w | 座位 | zuòwèi | seat | |
+p | 这是我的座位 | zhè shì wǒ de zuòwèi | this is my seat | this is my seat | Show your seat number on your phone.
+w | 二等座 | èr děng zuò | second-class seat | second class seat |
+w | 一等座 | yī děng zuò | first-class seat | |
+p | 这趟车去上海吗? | zhè tàng chē qù Shànghǎi ma? | does this train go to Shanghai? | this trip vehicle go Shanghai (q) |
+p | 下一站是哪儿? | xià yí zhàn shì nǎr? | what's the next stop? | next one station is where |
+p | 晚点了 | wǎndiǎn le | it's delayed | late point (done) |
+p | 安检 | ānjiǎn | security check | safe check | Metro and train stations all have bag scanners.
+w | 行李 | xíngli | luggage | |
+p | 去……坐几号线? | qù … zuò jǐ hào xiàn? | which line goes to …? | go … ride which line |
+@ At the train station
+Y | 你好,请问检票口在哪儿? | nǐ hǎo, qǐngwèn jiǎnpiàokǒu zài nǎr? | Hi, where's the ticket gate?
+A | 你的车次是多少? | nǐ de chēcì shì duōshao? | What's your train number?
+Y | G一零一。 | G yāo líng yāo. | G101.
+A | 在A十二。往前走。 | zài A shí'èr. wǎng qián zǒu. | It's A12. Go straight.
+Y | 谢谢! | xièxie! | Thanks!
+
+## 06 | Hotel | 🏨 | Shanghai | Check in, ask for WiFi and fix small room problems.
+w | 酒店 | jiǔdiàn | hotel | wine shop |
+w | 前台 | qiántái | front desk | front stage |
+p | 我要办入住 | wǒ yào bàn rùzhù | I'd like to check in | I want handle in-stay |
+p | 我有预订 | wǒ yǒu yùdìng | I have a reservation | I have booking |
+p | 这是我的护照 | zhè shì wǒ de hùzhào | here is my passport | this is my passport | Hotels must register foreign passports.
+w | 房间 | fángjiān | room | |
+p | 房间号 | fángjiān hào | room number | |
+w | 房卡 | fángkǎ | room key card | room card |
+w | 押金 | yājīn | deposit | |
+p | 要押金吗? | yào yājīn ma? | is there a deposit? | need deposit (q) |
+w | 退房 | tuì fáng | check out | return room |
+p | 几点退房? | jǐ diǎn tuì fáng? | what time is check-out? | what hour check-out |
+w | 早餐 | zǎocān | breakfast | early meal |
+p | 早餐几点? | zǎocān jǐ diǎn? | what time is breakfast? | |
+p | WiFi密码是多少? | WiFi mìmǎ shì duōshao? | what's the WiFi password? | WiFi secret-code is how-many |
+w | 电梯 | diàntī | elevator | electric ladder |
+p | 可以帮我叫车吗? | kěyǐ bāng wǒ jiào chē ma? | can you call a car for me? | can help me call car (q) |
+p | 可以寄存行李吗? | kěyǐ jìcún xíngli ma? | can I store my luggage? | can deposit luggage (q) | Great for the last day before a late train.
+p | 空调坏了 | kōngtiáo huài le | the AC is broken | AC broken (done) |
+p | 没有热水 | méiyǒu rè shuǐ | there's no hot water | no hot water |
+p | 我的房卡不能用 | wǒ de fángkǎ bù néng yòng | my key card doesn't work | my room-card can't use |
+p | 请再给我一条毛巾 | qǐng zài gěi wǒ yì tiáo máojīn | please give me another towel | please again give me one (mw) towel |
+w | 毛巾 | máojīn | towel | |
+w | 吹风机 | chuīfēngjī | hair dryer | blow wind machine |
+w | 充电器 | chōngdiànqì | charger | charge electricity device |
+p | 有转换插头吗? | yǒu zhuǎnhuàn chātóu ma? | do you have a plug adapter? | have convert plug (q) | China uses US-style flat pins too, so US plugs usually fit.
+w | 矿泉水 | kuàngquánshuǐ | mineral water | | Don't drink tap water – hotels give free bottles.
+p | 请打扫房间 | qǐng dǎsǎo fángjiān | please clean the room | please sweep room |
+p | 请勿打扰 | qǐng wù dǎrǎo | do not disturb | please don't disturb | You'll see this on the door hanger.
+@ Checking in
+A | 您好,办入住吗? | nín hǎo, bàn rùzhù ma? | Hello, checking in?
+Y | 对。我有预订。这是我的护照。 | duì. wǒ yǒu yùdìng. zhè shì wǒ de hùzhào. | Yes. I have a reservation. Here's my passport.
+A | 好的。押金五百块。 | hǎo de. yājīn wǔbǎi kuài. | OK. The deposit is 500 yuan.
+Y | 可以用支付宝吗? | kěyǐ yòng Zhīfùbǎo ma? | Can I use Alipay?
+A | 可以。您的房间是八零八。 | kěyǐ. nín de fángjiān shì bā líng bā. | Yes. Your room is 808.
+Y | WiFi密码是多少? | WiFi mìmǎ shì duōshao? | What's the WiFi password?

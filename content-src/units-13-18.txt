@@ -1,0 +1,219 @@
+## 13 | Directions | 🧭 | Chongqing | Ask where things are and follow simple directions.
+p | 请问 | qǐngwèn | excuse me, may I ask | please ask | Start every question to a stranger with 请问.
+p | ……在哪儿? | … zài nǎr? | where is …? | … at where |
+p | 厕所在哪儿? | cèsuǒ zài nǎr? | where's the toilet? | toilet at where | Carry tissues: many public toilets have no paper.
+w | 厕所 | cèsuǒ | toilet | |
+w | 洗手间 | xǐshǒujiān | restroom | wash hand room | Politer than 厕所.
+p | 地铁站在哪儿? | dìtiě zhàn zài nǎr? | where's the metro station? | |
+p | 离这儿远吗? | lí zhèr yuǎn ma? | is it far from here? | from here far (q) |
+w | 远 | yuǎn | far | |
+w | 近 | jìn | near | |
+p | 很近 | hěn jìn | very close | |
+p | 走路要多久? | zǒulù yào duō jiǔ? | how long is the walk? | walk need how long |
+w | 走路 | zǒulù | to walk | walk road |
+p | 一直走 | yìzhí zǒu | go straight | straight walk |
+p | 往左拐 | wǎng zuǒ guǎi | turn left | towards left turn |
+p | 往右拐 | wǎng yòu guǎi | turn right | towards right turn |
+w | 左边 | zuǒbian | left side | |
+w | 右边 | yòubian | right side | |
+w | 前面 | qiánmiàn | in front / ahead | |
+w | 后面 | hòumiàn | behind | |
+w | 旁边 | pángbiān | next to | |
+w | 对面 | duìmiàn | opposite / across | |
+w | 楼上 | lóushàng | upstairs | | Chongqing is so steep that the "ground floor" can be the 10th floor!
+w | 楼下 | lóuxià | downstairs | |
+w | 路口 | lùkǒu | intersection | road mouth |
+w | 红绿灯 | hónglǜdēng | traffic light | red green light |
+w | 东 / 南 / 西 / 北 | dōng / nán / xī / běi | east / south / west / north | | Big streets and exits use these: 东口 East exit.
+p | 我迷路了 | wǒ mílù le | I'm lost | I lose road (done) |
+p | 可以给我看地图吗? | kěyǐ gěi wǒ kàn dìtú ma? | can you show me on the map? | can give me look map (q) |
+w | 地图 | dìtú | map | earth picture | Apple Maps and Amap (高德地图 Gāodé dìtú) work best in China.
+p | 我在这里 | wǒ zài zhèli | I'm here | I at here |
+@ Lost in Chongqing
+Y | 请问,洪崖洞在哪儿? | qǐngwèn, Hóngyádòng zài nǎr? | Excuse me, where's Hongyadong?
+A | 一直走,然后往左拐。 | yìzhí zǒu, ránhòu wǎng zuǒ guǎi. | Go straight, then turn left.
+Y | 离这儿远吗? | lí zhèr yuǎn ma? | Is it far from here?
+A | 不远,走路十分钟。 | bù yuǎn, zǒulù shí fēnzhōng. | Not far, ten minutes on foot.
+Y | 谢谢! | xièxie! | Thanks!
+
+## 14 | Sightseeing & tickets | 🏯 | Chengdu | Buy tickets and enjoy the Great Wall, the Bund and the pandas.
+w | 门票 | ménpiào | entrance ticket | door ticket | Many sights need online booking with your passport number – book days ahead.
+p | 买两张门票 | mǎi liǎng zhāng ménpiào | buy two tickets | buy two (mw) tickets |
+w | 张 | zhāng | (measure word for tickets, paper) | |
+p | 学生票 | xuésheng piào | student ticket | | Usually only for full-time students in China – try your ID!
+p | 要预约吗? | yào yùyuē ma? | do I need to book? | need reserve (q) |
+w | 预约 | yùyuē | reservation / booking | |
+w | 景点 | jǐngdiǎn | tourist sight | scenery point |
+w | 长城 | Chángchéng | the Great Wall | long wall |
+w | 故宫 | Gùgōng | the Forbidden City | former palace | Closed on Mondays. Book on the official mini-program.
+w | 天安门 | Tiān'ānmén | Tiananmen | heaven peace gate |
+w | 外滩 | Wàitān | the Bund (Shanghai) | outer beach |
+w | 熊猫 | xióngmāo | panda | bear cat | Chengdu Panda Base: go early (8 a.m.) – pandas sleep after feeding.
+w | 大熊猫基地 | dàxióngmāo jīdì | Panda Base | giant panda base |
+w | 洪崖洞 | Hóngyádòng | Hongyadong (Chongqing) | |
+w | 宽窄巷子 | Kuānzhǎi xiàngzi | Wide & Narrow Alleys (Chengdu) | wide narrow alleys |
+w | 博物馆 | bówùguǎn | museum | broad things hall |
+w | 寺庙 | sìmiào | temple | |
+w | 公园 | gōngyuán | park | public garden |
+w | 夜景 | yèjǐng | night view | night scenery | Chongqing and the Bund are famous for it.
+w | 导游 | dǎoyóu | tour guide | |
+p | 博物馆几点关门? | bówùguǎn jǐ diǎn guān mén? | what time does the museum close? | museum what hour close door |
+p | 可以进去吗? | kěyǐ jìnqu ma? | can we go in? | can enter (q) |
+p | 门票多少钱? | ménpiào duōshao qián? | how much is the ticket? | |
+p | 这是什么? | zhè shì shénme? | what is this? | this is what |
+p | 太美了! | tài měi le! | so beautiful! | too beautiful (done) |
+p | 太酷了! | tài kù le! | so cool! | too cool (done) | 酷 kù is borrowed from English "cool".
+p | 人太多了 | rén tài duō le | way too many people | people too many (done) | Normal at every famous sight. Go early!
+w | 排队 | páiduì | to line up / queue | arrange line |
+p | 在哪儿排队? | zài nǎr páiduì? | where's the line? | at where queue |
+w | 川剧变脸 | Chuānjù biànliǎn | Sichuan opera face-changing | Sichuan opera change face | Don't miss a show in Chengdu.
+@ Buying tickets at the Panda Base
+Y | 你好,买三张门票。 | nǐ hǎo, mǎi sān zhāng ménpiào. | Hi, three tickets please.
+A | 要预约。请给我看护照。 | yào yùyuē. qǐng gěi wǒ kàn hùzhào. | You need to book. Please show me your passports.
+Y | 好的。熊猫在哪儿? | hǎo de. xióngmāo zài nǎr? | OK. Where are the pandas?
+A | 一直走,左边。 | yìzhí zǒu, zuǒbian. | Straight ahead, on the left.
+Y | 太好了,谢谢! | tài hǎo le, xièxie! | Great, thanks!
+
+## 15 | Nature & hiking | ⛰️ | Chengdu | Ride cable cars and hike in Zhangjiajie's floating mountains.
+w | 山 | shān | mountain | |
+w | 爬山 | pá shān | to hike / climb a mountain | climb mountain |
+w | 索道 | suǒdào | cable car | rope way | Tianmen Mountain has one of the longest cable cars in the world.
+w | 缆车 | lǎnchē | cable car (cabin) | cable car |
+w | 天门山 | Tiānmén Shān | Tianmen Mountain | heaven gate mountain |
+w | 森林公园 | sēnlín gōngyuán | forest park | forest park |
+w | 百龙天梯 | Bǎilóng tiāntī | Bailong Elevator | hundred dragon sky ladder | 326 m glass elevator up the cliff in Zhangjiajie.
+w | 玻璃栈道 | bōli zhàndào | glass skywalk | glass plank road |
+p | 门票包括索道吗? | ménpiào bāokuò suǒdào ma? | does the ticket include the cable car? | ticket include cable-car (q) | Zhangjiajie tickets often exclude the elevator and cable cars.
+w | 台阶 | táijiē | steps / stairs | | Chinese mountains have thousands of stone steps.
+w | 观景台 | guānjǐngtái | viewing platform | view scenery platform |
+w | 山顶 | shāndǐng | summit / top | mountain top |
+p | 到山顶要多久? | dào shāndǐng yào duō jiǔ? | how long to the top? | arrive top need how long |
+w | 下山 | xià shān | go down the mountain | |
+w | 上山 | shàng shān | go up the mountain | |
+w | 猴子 | hóuzi | monkey | | Zhangjiajie monkeys steal food. Hide snacks!
+p | 别喂猴子 | bié wèi hóuzi | don't feed the monkeys | don't feed monkey |
+w | 雾 | wù | fog / mist | | The mist is what makes the "Avatar mountains" magical.
+w | 下雨 | xià yǔ | to rain | fall rain |
+w | 雨衣 | yǔyī | raincoat | rain clothes |
+w | 天气 | tiānqì | weather | sky air |
+w | 冷 | lěng | cold | |
+w | 热 | rè | hot | |
+p | 我累了 | wǒ lèi le | I'm tired | I tired (done) |
+p | 休息一下吧 | xiūxi yíxià ba | let's take a break | rest one-bit (suggestion) |
+w | 小心 | xiǎoxīn | careful! | small heart |
+p | 小心台阶 | xiǎoxīn táijiē | mind the steps | careful steps |
+w | 风景 | fēngjǐng | scenery | wind view |
+p | 风景真漂亮! | fēngjǐng zhēn piàoliang! | the scenery is really beautiful! | scenery really beautiful |
+w | 景区巴士 | jǐngqū bāshì | park shuttle bus | scenic-area bus | Zhangjiajie park has free shuttle buses between areas – keep your ticket.
+@ On the mountain
+Y | 请问,索道在哪儿? | qǐngwèn, suǒdào zài nǎr? | Excuse me, where's the cable car?
+A | 前面,右边。 | qiánmiàn, yòubian. | Ahead, on the right.
+Y | 到山顶要多久? | dào shāndǐng yào duō jiǔ? | How long to the top?
+A | 坐索道半个小时。 | zuò suǒdào bàn gè xiǎoshí. | Half an hour by cable car.
+Y | 太好了。我累了! | tài hǎo le. wǒ lèi le! | Great. I'm tired!
+
+## 16 | Small talk & compliments | 💬 | Chengdu | Make friends: compliments, MBA talk and polite answers.
+p | 你的中文很好 | nǐ de Zhōngwén hěn hǎo | your Chinese is very good | your Chinese very good | You will hear this a lot after one 你好!
+p | 哪里哪里 | nǎli nǎli | not at all (modest reply) | where where | The classic modest answer to a compliment.
+p | 你过奖了 | nǐ guòjiǎng le | you flatter me | you over-praise |
+p | 你是哪国人? | nǐ shì nǎ guó rén? | where are you from? | you are which country person |
+p | 我在伯克利读MBA | wǒ zài Bókèlì dú MBA | I study an MBA at Berkeley | I at Berkeley study MBA |
+w | 加州 | Jiāzhōu | California | |
+w | 旧金山 | Jiùjīnshān | San Francisco | old gold mountain | Named after the Gold Rush.
+w | 工作 | gōngzuò | work / job | |
+p | 你做什么工作? | nǐ zuò shénme gōngzuò? | what do you do (for work)? | you do what work |
+p | 我以前是咨询顾问 | wǒ yǐqián shì zīxún gùwèn | I used to be a consultant | I before was consult adviser |
+w | 科技 | kējì | tech / technology | |
+w | 公司 | gōngsī | company | |
+w | 第一次 | dì yī cì | the first time | number one time |
+p | 这是我第一次来中国 | zhè shì wǒ dì yī cì lái Zhōngguó | this is my first time in China | this is my first time come China |
+p | 我很喜欢中国 | wǒ hěn xǐhuan Zhōngguó | I like China a lot | I very like China |
+p | 我喜欢中国菜 | wǒ xǐhuan Zhōngguó cài | I like Chinese food | |
+p | 你真好 | nǐ zhēn hǎo | you're so kind | you really good |
+p | 你很漂亮 | nǐ hěn piàoliang | you're very pretty | you very pretty |
+p | 你很帅 | nǐ hěn shuài | you're very handsome | you very handsome |
+p | 好厉害! | hǎo lìhai! | awesome! / impressive! | good fierce | Great all-purpose praise.
+p | 加微信吧 | jiā Wēixìn ba | let's add each other on WeChat | add WeChat (suggestion) | Everyone exchanges WeChat. Show your QR code.
+p | 我扫你的微信 | wǒ sǎo nǐ de Wēixìn | I'll scan your WeChat code | I scan your WeChat |
+p | 你去过美国吗? | nǐ qù guo Měiguó ma? | have you been to the US? | you go (experienced) America (q) |
+p | 欢迎来美国! | huānyíng lái Měiguó! | welcome to come to the US! | welcome come America |
+p | 你多大? | nǐ duō dà? | how old are you? | you how big | Fine to ask peers; don't ask elders.
+p | 你结婚了吗? | nǐ jiéhūn le ma? | are you married? | you marry (done) (q) | A normal question in China – don't be surprised.
+p | 还没有 | hái méiyǒu | not yet | still not have |
+p | 真的吗? | zhēn de ma? | really? | true (q) |
+p | 有意思 | yǒu yìsi | interesting | have meaning |
+p | 一路平安 | yí lù píng'ān | have a safe trip | whole road peace |
+@ Chatting on the train
+A | 你好!你是哪国人? | nǐ hǎo! nǐ shì nǎ guó rén? | Hi! Where are you from?
+Y | 我是美国人。这是我第一次来中国。 | wǒ shì Měiguó rén. zhè shì wǒ dì yī cì lái Zhōngguó. | I'm American. It's my first time in China.
+A | 你的中文很好! | nǐ de Zhōngwén hěn hǎo! | Your Chinese is very good!
+Y | 哪里哪里!加微信吧? | nǎli nǎli! jiā Wēixìn ba? | Not at all! Shall we add each other on WeChat?
+A | 好啊!我扫你。 | hǎo a! wǒ sǎo nǐ. | Sure! I'll scan you.
+
+## 17 | Nightlife & toasting | 🍻 | Chengdu | Toast, drink and sing karaoke like a local.
+p | 干杯! | gānbēi! | cheers! (bottoms up) | dry cup | Literally "dry the glass". At banquets it can mean finish your drink!
+p | 随意 | suíyì | drink as you like | follow wish | Say 随意 to sip instead of finishing the glass.
+w | 啤酒 | píjiǔ | beer | | Tsingtao 青岛 Qīngdǎo and Snow 雪花 Xuěhuā are everywhere.
+w | 白酒 | báijiǔ | baijiu (Chinese liquor) | white alcohol | 50%+ alcohol. Pace yourself!
+w | 红酒 | hóngjiǔ | red wine | red alcohol |
+w | 酒吧 | jiǔbā | bar | alcohol bar |
+w | 鸡尾酒 | jīwěijiǔ | cocktail | chicken tail alcohol |
+p | 来一瓶啤酒 | lái yì píng píjiǔ | a bottle of beer, please | come one bottle beer |
+p | 冰啤酒 | bīng píjiǔ | cold beer | ice beer | Some places serve beer at room temperature. Ask for 冰的.
+p | 我请你喝一杯 | wǒ qǐng nǐ hē yì bēi | let me buy you a drink | I invite you drink one cup |
+w | 喝 | hē | to drink | |
+p | 我喝多了 | wǒ hē duō le | I've had too much | I drink much (done) |
+p | 我不喝酒 | wǒ bù hē jiǔ | I don't drink alcohol | I not drink alcohol |
+p | 我开车 | wǒ kāi chē | I'm driving | I drive car |
+w | KTV | KTV | karaoke | | Private karaoke rooms. A Chinese night out classic.
+p | 我们去唱歌吧! | wǒmen qù chàng gē ba! | let's go sing! | we go sing song (suggestion) |
+p | 你唱得真好! | nǐ chàng de zhēn hǎo! | you sing really well! | you sing (result) really good |
+w | 烧烤 | shāokǎo | barbecue skewers | burn roast | Late-night BBQ is the Chengdu/Chongqing way to end a night.
+w | 夜宵 | yèxiāo | late-night snack | night snack |
+p | 祝你健康! | zhù nǐ jiànkāng! | to your health! | wish you health |
+p | 为我们的友谊干杯! | wèi wǒmen de yǒuyì gānbēi! | to our friendship! | for our friendship dry-cup |
+p | 生日快乐! | shēngrì kuàilè! | happy birthday! | birthday happy |
+p | 太开心了! | tài kāixīn le! | so much fun! / so happy! | too happy (done) |
+p | 再来一轮! | zài lái yì lún! | another round! | again come one round |
+p | 走吧! | zǒu ba! | let's go! | walk (suggestion) |
+p | 我们回酒店吧 | wǒmen huí jiǔdiàn ba | let's go back to the hotel | we return hotel (suggestion) |
+p | 敬你一杯 | jìng nǐ yì bēi | a toast to you | respect you one cup | At a banquet, hold your glass lower than the host's when you clink.
+@ A night out in Chengdu
+A | 来,干杯! | lái, gānbēi! | Come on, cheers!
+Y | 干杯!为我们的友谊干杯! | gānbēi! wèi wǒmen de yǒuyì gānbēi! | Cheers! To our friendship!
+A | 再来一瓶? | zài lái yì píng? | Another bottle?
+Y | 我喝多了……随意吧! | wǒ hē duō le … suíyì ba! | I've had too much... let's just sip!
+A | 哈哈,好!我们去唱歌吧! | hāhā, hǎo! wǒmen qù chàng gē ba! | Haha, OK! Let's go sing!
+
+## 18 | Photos | 📸 | Zhangjiajie | Ask for photos, pose and say "cheese".
+p | 可以拍照吗? | kěyǐ pāizhào ma? | can I take photos? | can take-photo (q) | Some temples and museums don't allow photos.
+w | 拍照 | pāizhào | take a photo | |
+w | 照片 | zhàopiàn | photo | |
+p | 可以帮我们拍张照吗? | kěyǐ bāng wǒmen pāi zhāng zhào ma? | could you take a photo of us? | can help us take one photo (q) |
+p | 可以跟你拍张照吗? | kěyǐ gēn nǐ pāi zhāng zhào ma? | can I take a photo with you? | can with you take one photo (q) | Expect locals to ask YOU this too!
+p | 一起拍吧! | yìqǐ pāi ba! | let's take one together! | together take (suggestion) |
+w | 自拍 | zìpāi | selfie | self take |
+p | 茄子! | qiézi! | cheese! | eggplant | Chinese say "eggplant" instead of "cheese" – it makes you smile.
+p | 一,二,三! | yī, èr, sān! | one, two, three! | |
+p | 再拍一张 | zài pāi yì zhāng | one more photo | again take one (mw) |
+p | 横着拍 | héngzhe pāi | take it horizontally | horizontal take |
+p | 竖着拍 | shùzhe pāi | take it vertically | vertical take |
+p | 拍全身 | pāi quánshēn | get my whole body | take whole body |
+p | 把山拍进去 | bǎ shān pāi jìnqu | get the mountain in | (take) mountain shoot in |
+p | 好看! | hǎokàn! | looks great! | good look |
+p | 拍得真好! | pāi de zhēn hǎo! | great photo! | take (result) really good |
+p | 我闭眼了 | wǒ bì yǎn le | I blinked | I close eye (done) |
+p | 发给我 | fā gěi wǒ | send it to me | send to me | Usually via WeChat.
+w | 美颜 | měiyán | beauty filter | beautiful face | Chinese phone cameras have beauty filters on by default.
+w | 无人机 | wúrénjī | drone | no-person machine | Drones are banned in many scenic areas.
+p | 这里不能拍照 | zhèli bù néng pāizhào | no photos here | here can't take-photo |
+w | 网红 | wǎnghóng | influencer / insta-famous | net red | 网红店 = an "Instagrammable" shop.
+w | 打卡 | dǎkǎ | check in (at a famous spot) | punch card | People "打卡" famous spots by taking a photo there.
+p | 往左一点 | wǎng zuǒ yìdiǎn | a bit to the left | towards left a-bit |
+p | 笑一笑! | xiào yí xiào! | smile! | smile one smile |
+@ A photo at Tianmen Mountain
+Y | 你好,可以帮我们拍张照吗? | nǐ hǎo, kěyǐ bāng wǒmen pāi zhāng zhào ma? | Hi, could you take a photo of us?
+A | 可以!一,二,三,茄子! | kěyǐ! yī, èr, sān, qiézi! | Sure! One, two, three, cheese!
+Y | 谢谢!可以把山拍进去吗? | xièxie! kěyǐ bǎ shān pāi jìnqu ma? | Thanks! Can you get the mountain in?
+A | 好,再拍一张。 | hǎo, zài pāi yì zhāng. | OK, one more.
+Y | 拍得真好!谢谢! | pāi de zhēn hǎo! xièxie! | Great photo! Thanks!
